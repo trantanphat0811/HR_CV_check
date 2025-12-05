@@ -1,0 +1,359 @@
+{% extends "base.html" %}
+
+{% block title %}Dự đoán Ứng viên - HR Intelligence System{% endblock %}
+
+{% block content %}
+<!-- Header -->
+<div class="row mb-4">
+    <div class="col-12" data-aos="fade-up">
+        <div class="text-center">
+            <h1 class="display-5 fw-bold text-white mb-3">
+                <i class="fas fa-user-check me-3"></i>Dự đoán Ứng viên
+            </h1>
+            <p class="lead text-white-50">
+                Phân tích và đánh giá độ phù hợp của ứng viên với vị trí tuyển dụng bằng AI
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- Form Section -->
+    <div class="col-lg-6" data-aos="fade-right">
+        <div class="card custom-card">
+            <div class="card-header-custom">
+                <h5 class="mb-0">
+                    <i class="fas fa-user-plus me-2"></i>Thông tin Ứng viên
+                </h5>
+            </div>
+            <div class="card-body-custom">
+                <form method="POST" id="predictionForm">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label class="form-label-custom">
+                                <i class="fas fa-id-badge me-2"></i>Mã Ứng viên
+                            </label>
+                            <input type="text" class="form-control" name="candidate_id"
+                                   placeholder="Ví dụ: UV_001" required
+                                   value="{{ candidate.candidate_id if candidate else '' }}">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label-custom">
+                                <i class="fas fa-calendar-check me-2"></i>Số năm Kinh nghiệm
+                            </label>
+                            <input type="number" class="form-control" name="years_experience"
+                                   min="0" max="50" placeholder="Ví dụ: 5" required
+                                   value="{{ candidate.years_experience if candidate else '' }}">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label-custom">
+                                <i class="fas fa-graduation-cap me-2"></i>Trình độ Học vấn
+                            </label>
+                            <select class="form-select" name="education_level" required>
+                                <option value="">Chọn trình độ</option>
+                                <option value="high_school" {% if candidate and candidate.education_level == 'high_school' %}selected{% endif %}>Tốt nghiệp THPT</option>
+                                <option value="associate" {% if candidate and candidate.education_level == 'associate' %}selected{% endif %}>Cao đẳng</option>
+                                <option value="bachelor" {% if candidate and candidate.education_level == 'bachelor' %}selected{% endif %}>Cử nhân</option>
+                                <option value="master" {% if candidate and candidate.education_level == 'master' %}selected{% endif %}>Thạc sĩ</option>
+                                <option value="phd" {% if candidate and candidate.education_level == 'phd' %}selected{% endif %}>Tiến sĩ</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label-custom">
+                                <i class="fas fa-code me-2"></i>Kỹ năng
+                            </label>
+                            <textarea class="form-control" name="skills" rows="3"
+                                      placeholder="Ví dụ: python, machine learning, sql, teamwork, leadership" required>{{ candidate.skills if candidate else '' }}</textarea>
+                            <small class="text-muted">Phân cách các kỹ năng bằng dấu phẩy</small>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label-custom">
+                                <i class="fas fa-briefcase me-2"></i>Mô tả Kinh nghiệm
+                            </label>
+                            <textarea class="form-control" name="experience_description" rows="4"
+                                      placeholder="Mô tả chi tiết về kinh nghiệm làm việc của ứng viên..." required>{{ candidate.experience_description if candidate else '' }}</textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label-custom">
+                                <i class="fas fa-user-tie me-2"></i>Vị trí Ứng tuyển
+                            </label>
+                            <input type="text" class="form-control" name="position_applied"
+                                   placeholder="Ví dụ: Data Analyst, Software Developer" required
+                                   value="{{ candidate.position_applied if candidate else '' }}">
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-success-custom btn-lg w-100">
+                                <i class="fas fa-search me-2"></i>
+                                <span class="btn-text">Thực hiện Dự đoán</span>
+                                <div class="loading-spinner"></div>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Tips Card -->
+        <div class="card custom-card mt-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-body">
+                <h6 class="mb-3">
+                    <i class="fas fa-lightbulb text-warning me-2"></i>
+                    Mẹo để có kết quả tốt nhất
+                </h6>
+                <ul class="small text-muted mb-0">
+                    <li>Cung cấp thông tin chính xác và đầy đủ</li>
+                    <li>Liệt kê các kỹ năng liên quan đến vị trí ứng tuyển</li>
+                    <li>Mô tả chi tiết kinh nghiệm làm việc</li>
+                    <li>Sử dụng tiếng Anh cho tên kỹ năng quốc tế</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Section -->
+    <div class="col-lg-6" data-aos="fade-left">
+        {% if result %}
+        <!-- Result Card -->
+        <div class="result-card {{ 'result-suitable' if result.prediction == 'Suitable' else 'result-unsuitable' }}" data-aos="zoom-in">
+            <div class="d-flex align-items-center mb-4">
+                <div class="result-icon me-3">
+                    {% if result.prediction == 'Suitable' %}
+                        <i class="fas fa-check-circle fa-3x text-success"></i>
+                    {% else %}
+                        <i class="fas fa-times-circle fa-3x text-danger"></i>
+                    {% endif %}
+                </div>
+                <div>
+                    <h4 class="mb-1">
+                        {{ result.get('prediction_vietnamese', result.prediction) }}
+                    </h4>
+                    <p class="text-muted mb-0">Kết quả dự đoán AI</p>
+                </div>
+            </div>
+
+            <!-- Confidence Meter -->
+            <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="fw-semibold">Độ tin cậy</span>
+                    <span class="confidence-badge {{
+                        'confidence-high' if result.confidence > 0.8
+                        else 'confidence-medium' if result.confidence > 0.6
+                        else 'confidence-low'
+                    }}">
+                        {{ (result.confidence * 100)|round(1) }}%
+                    </span>
+                </div>
+                <div class="progress progress-custom">
+                    <div class="progress-bar progress-bar-custom"
+                         style="width: {{ (result.confidence * 100) }}%"
+                         role="progressbar"></div>
+                </div>
+            </div>
+
+            <!-- Recommendation -->
+            <div class="alert alert-{{
+                'success' if result.prediction == 'Suitable' and result.confidence > 0.7
+                else 'warning' if result.prediction == 'Suitable'
+                else 'danger'
+            }} mb-4">
+                <h6 class="alert-heading">
+                    <i class="fas fa-lightbulb me-2"></i>Khuyến nghị
+                </h6>
+                <p class="mb-0">{{ result.get('recommendation_vietnamese', result.recommendation) }}</p>
+            </div>
+
+            <!-- Candidate Summary -->
+            <div class="bg-light rounded p-3">
+                <h6 class="mb-3">
+                    <i class="fas fa-user me-2"></i>Thông tin ứng viên
+                </h6>
+                <div class="row g-2">
+                    <div class="col-6">
+                        <small class="text-muted">Mã ứng viên</small>
+                        <p class="mb-0 fw-semibold">{{ result.candidate_id }}</p>
+                    </div>
+                    <div class="col-6">
+                        <small class="text-muted">Kinh nghiệm</small>
+                        <p class="mb-0 fw-semibold">{{ candidate.years_experience }} năm</p>
+                    </div>
+                    <div class="col-6">
+                        <small class="text-muted">Học vấn</small>
+                        <p class="mb-0 fw-semibold">{{ result.get('education_display', candidate.education_level) }}</p>
+                    </div>
+                    <div class="col-6">
+                        <small class="text-muted">Vị trí</small>
+                        <p class="mb-0 fw-semibold">{{ candidate.position_applied }}</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Feedback -->
+            {% if result.get('detailed_feedback') %}
+            <div class="mt-3">
+                <h6>
+                    <i class="fas fa-info-circle me-2"></i>Phân tích chi tiết
+                </h6>
+                {% for feedback in result.detailed_feedback %}
+                <p class="small mb-1">
+                    <i class="fas fa-chevron-right text-primary me-1"></i>
+                    {{ feedback }}
+                </p>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="card custom-card mt-3" data-aos="fade-up">
+            <div class="card-body">
+                <div class="d-grid gap-2 d-md-flex">
+                    <button onclick="window.print()" class="btn btn-outline-primary">
+                        <i class="fas fa-print me-2"></i>In kết quả
+                    </button>
+                    <button onclick="resetForm()" class="btn btn-outline-secondary">
+                        <i class="fas fa-redo me-2"></i>Dự đoán khác
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        {% else %}
+        <!-- Default State -->
+        <div class="card custom-card" data-aos="zoom-in">
+            <div class="text-center py-5">
+                <div class="feature-icon mx-auto mb-4" style="width: 100px; height: 100px;">
+                    <i class="fas fa-robot fa-3x"></i>
+                </div>
+                <h4 class="mb-3">Sẵn sàng dự đoán</h4>
+                <p class="text-muted mb-4">
+                    Điền thông tin ứng viên vào form bên trái để hệ thống AI phân tích và đưa ra dự đoán
+                </p>
+
+                <div class="text-start">
+                    <h6 class="mb-3">
+                        <i class="fas fa-info-circle text-primary me-2"></i>
+                        Các yếu tố được phân tích:
+                    </h6>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Kỹ năng bắt buộc</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Kinh nghiệm phù hợp</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Trình độ học vấn</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-check-circle text-success me-2"></i>
+                                <span>Kỹ năng ưu tiên</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sample Data -->
+        <div class="card custom-card mt-3" data-aos="fade-up">
+            <div class="card-body">
+                <h6 class="mb-3">
+                    <i class="fas fa-database text-info me-2"></i>
+                    Thử với dữ liệu mẫu
+                </h6>
+                <p class="small text-muted mb-3">
+                    Sử dụng các mẫu dữ liệu dưới đây để nhanh chóng xem cách hệ thống hoạt động
+                </p>
+                <div class="d-grid gap-2">
+                    <button onclick="loadSampleData('data_scientist')" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-flask me-2"></i>Data Scientist
+                    </button>
+                    <button onclick="loadSampleData('web_developer')" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-code me-2"></i>Web Developer
+                    </button>
+                    <button onclick="loadSampleData('project_manager')" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-project-diagram me-2"></i>Project Manager
+                    </button>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<script>
+function loadSampleData(position) {
+    const samples = {
+        'data_scientist': {
+            candidate_id: 'DS_001',
+            years_experience: 3,
+            education_level: 'master',
+            skills: 'python, sql, machine learning, statistics, data analysis, pandas, numpy',
+            experience_description: '3 năm kinh nghiệm phân tích dữ liệu và xây dựng mô hình machine learning cho các dự án thương mại điện tử',
+            position_applied: 'Data Scientist'
+        },
+        'web_developer': {
+            candidate_id: 'WD_001',
+            years_experience: 4,
+            education_level: 'bachelor',
+            skills: 'javascript, react, nodejs, html, css, mongodb, git, agile',
+            experience_description: '4 năm phát triển web full-stack với React và Node.js, đã tham gia 5+ dự án hoàn thành',
+            position_applied: 'Web Developer'
+        },
+        'project_manager': {
+            candidate_id: 'PM_001',
+            years_experience: 6,
+            education_level: 'bachelor',
+            skills: 'project management, agile, scrum, leadership, communication, risk management',
+            experience_description: '6 năm quản lý dự án IT, chứng chỉ PMP, kinh nghiệm dẫn dắt team 10+ nhân viên',
+            position_applied: 'Project Manager'
+        }
+    };
+
+    const data = samples[position];
+    if (data) {
+        document.querySelector('[name="candidate_id"]').value = data.candidate_id;
+        document.querySelector('[name="years_experience"]').value = data.years_experience;
+        document.querySelector('[name="education_level"]').value = data.education_level;
+        document.querySelector('[name="skills"]').value = data.skills;
+        document.querySelector('[name="experience_description"]').value = data.experience_description;
+        document.querySelector('[name="position_applied"]').value = data.position_applied;
+
+        // Scroll to top
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+}
+
+function resetForm() {
+    document.getElementById('predictionForm').reset();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// Form submission loading state
+document.getElementById('predictionForm').addEventListener('submit', function() {
+    const submitBtn = this.querySelector('button[type="submit"]');
+    const btnText = submitBtn.querySelector('.btn-text');
+    const spinner = submitBtn.querySelector('.loading-spinner');
+
+    btnText.style.display = 'none';
+    spinner.style.display = 'inline-block';
+    submitBtn.disabled = true;
+});
+</script>
+{% endblock %}

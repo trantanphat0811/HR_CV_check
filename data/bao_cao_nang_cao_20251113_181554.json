@@ -1,0 +1,19 @@
+{
+  "total_candidates": 1000,
+  "suitable_candidates": 597,
+  "unsuitable_candidates": 403,
+  "suitable_percentage": 59.699999999999996,
+  "average_confidence": 0.6846150974635191,
+  "high_confidence_suitable": 517,
+  "medium_confidence_suitable": 80,
+  "low_confidence_suitable": 0,
+  "timestamp": "13/11/2025 18:15:54",
+  "summary": "Đã xử lý 1000 ứng viên với logic kỹ năng nâng cao, trong đó 597 ứng viên phù hợp (59.7%)",
+  "system_version": "HR DSS v3.0 - Enhanced with Required Skills Logic",
+  "quality_analysis": {
+    "high_confidence_count": 517,
+    "medium_confidence_count": 80,
+    "low_confidence_count": 0,
+    "recommendation": "Chất lượng ứng viên rất tốt, nhiều ứng viên xuất sắc"
+  }
+}

@@ -1,0 +1,1001 @@
+candidate_id,years_experience,education_level,skills,experience_description,position_applied,suitable
+CAND_0001,2,bachelor,"microservices, problem solving, adaptability, communication, aws","Experienced fullstack developer with 2 years working with microservices, problem solving, adaptability",fullstack_developer,0
+CAND_0002,9,phd,"critical thinking, prototyping, teamwork, design, html, communication","Experienced designer with 9 years working with critical thinking, prototyping, teamwork",designer,1
+CAND_0003,0,phd,"process modeling, excel, adaptability, communication, sql, business intelligence","Experienced business analyst with 0 years working with process modeling, excel, adaptability",business_analyst,1
+CAND_0004,2,master,"problem solving, communication, c#, docker, programming, javascript, python","Experienced software developer with 2 years working with problem solving, communication, c#",software_developer,1
+CAND_0005,8,master,"project management, scrum, risk management, teamwork, agile, stakeholder management, pmp","Experienced project manager with 8 years working with project management, scrum, risk management",project_manager,1
+CAND_0006,9,bachelor,"critical thinking, machine learning, problem solving, statistics, sql, numpy, python, creativity","Experienced data scientist with 9 years working with critical thinking, machine learning, problem solving",data_scientist,1
+CAND_0007,1,bachelor,"critical thinking, webpack, responsive design, teamwork, html, vue, figma, css, time management, javascript","Experienced frontend developer with 1 years working with critical thinking, webpack, responsive design",frontend_developer,1
+CAND_0008,5,high_school,"azure, communication, monitoring, linux, kubernetes, docker, jenkins, ansible","Experienced devops engineer with 5 years working with azure, communication, monitoring",devops_engineer,1
+CAND_0009,5,master,"indesign, illustrator, web design, photoshop, typography, time management","Experienced graphic designer with 5 years working with indesign, illustrator, web design",graphic_designer,0
+CAND_0010,3,bachelor,"programming, agile, problem solving, git","Experienced developer with 3 years working with programming, agile, problem solving",developer,1
+CAND_0011,0,high_school,"data visualization, statistics, tableau, time management","Experienced data analyst with 0 years working with data visualization, statistics, tableau",data_analyst,0
+CAND_0012,4,bachelor,"teamwork, leadership, api, communication, sql, docker","Experienced backend developer with 4 years working with teamwork, leadership, api",backend_developer,1
+CAND_0013,0,bachelor,"powerbi, excel, leadership, statistics, tableau, reporting, data analysis","Experienced analyst with 0 years working with powerbi, excel, leadership",analyst,1
+CAND_0014,0,master,"project management, leadership, communication","Experienced project manager with 0 years working with project management, leadership, communication",project_manager,1
+CAND_0015,2,master,"spark, critical thinking, machine learning, statistics, adaptability, pytorch, scipy","Experienced data scientist with 2 years working with spark, critical thinking, machine learning",data_scientist,0
+CAND_0016,0,phd,"php, html, vue, communication, nodejs, mongodb, css, time management, javascript, typescript","Experienced web developer with 0 years working with php, html, vue",web_developer,1
+CAND_0017,1,master,"data visualization, machine learning, problem solving","Experienced data analyst with 1 years working with data visualization, machine learning, problem solving",data_analyst,0
+CAND_0018,0,master,"teamwork, design","Experienced designer with 0 years working with teamwork, design",designer,1
+CAND_0019,9,associate,"powerbi, communication, time management, python, creativity","Experienced business analyst with 9 years working with powerbi, communication, time management",business_analyst,0
+CAND_0020,7,phd,"programming, c++, teamwork","Experienced software developer with 7 years working with programming, c++, teamwork",software_developer,1
+CAND_0021,7,bachelor,"critical thinking, pandas, teamwork, excel, tableau, sql, python","Experienced data analyst with 7 years working with critical thinking, pandas, teamwork",data_analyst,1
+CAND_0022,0,master,"critical thinking, leadership, agile, c++, javascript, python, testing","Experienced software developer with 0 years working with critical thinking, leadership, agile",software_developer,0
+CAND_0023,7,high_school,"teamwork, webpack, typescript","Experienced frontend developer with 7 years working with teamwork, webpack, typescript",frontend_developer,0
+CAND_0024,7,bachelor,"critical thinking, responsive design, html, vue, react, css, javascript","Experienced frontend developer with 7 years working with critical thinking, responsive design, html",frontend_developer,1
+CAND_0025,0,phd,"project management, risk management, teamwork, jira, adaptability, agile","Experienced project manager with 0 years working with project management, risk management, teamwork",project_manager,1
+CAND_0026,3,bachelor,"roadmap planning, teamwork, adaptability, agile, analytics, creativity","Experienced product manager with 3 years working with roadmap planning, teamwork, adaptability",product_manager,0
+CAND_0027,2,phd,"critical thinking, prototyping, design, adaptability, sketch, ui/ux","Experienced ui ux designer with 2 years working with critical thinking, prototyping, design",ui_ux_designer,1
+CAND_0028,1,master,"critical thinking, design, adaptability, adobe creative suite, creativity","Experienced graphic designer with 1 years working with critical thinking, design, adaptability",graphic_designer,1
+CAND_0029,7,phd,"responsive design, angular, teamwork","Experienced frontend developer with 7 years working with responsive design, angular, teamwork",frontend_developer,0
+CAND_0030,7,master,"sql, reporting, creativity","Experienced analyst with 7 years working with sql, reporting, creativity",analyst,0
+CAND_0031,12,associate,"critical thinking, html, problem solving, adaptability, sql, mongodb, css, postgresql, javascript","Experienced fullstack developer with 12 years working with critical thinking, html, problem solving",fullstack_developer,1
+CAND_0032,8,associate,"problem solving, api, sql, c#, docker, java, creativity","Experienced backend developer with 8 years working with problem solving, api, sql",backend_developer,1
+CAND_0033,1,bachelor,"excel, leadership, statistics, tableau, sql, r, data analysis, creativity","Experienced analyst with 1 years working with excel, leadership, statistics",analyst,1
+CAND_0034,10,master,"pandas, teamwork, tensorflow, adaptability, communication, sql, numpy, scipy, python","Experienced data scientist with 10 years working with pandas, teamwork, tensorflow",data_scientist,1
+CAND_0035,9,associate,"critical thinking, teamwork, excel, sql, creativity","Experienced business analyst with 9 years working with critical thinking, teamwork, excel",business_analyst,1
+CAND_0036,0,associate,"project management, teamwork, problem solving, agile, creativity","Experienced project manager with 0 years working with project management, teamwork, problem solving",project_manager,1
+CAND_0037,4,phd,"scrum, jira, leadership, problem solving, adaptability, time management","Experienced project manager with 4 years working with scrum, jira, leadership",project_manager,0
+CAND_0038,9,bachelor,"hyper-v, teamwork, leadership, adaptability, monitoring","Experienced system administrator with 9 years working with hyper-v, teamwork, leadership",system_administrator,0
+CAND_0039,5,phd,"process modeling, teamwork, problem solving, tableau, creativity","Experienced business analyst with 5 years working with process modeling, teamwork, problem solving",business_analyst,0
+CAND_0040,11,associate,"problem solving, communication, c#, c++, time management, programming","Experienced software developer with 11 years working with problem solving, communication, c#",software_developer,1
+CAND_0041,1,master,"critical thinking, problem solving, leadership, sql, r","Experienced analyst with 1 years working with critical thinking, problem solving, leadership",analyst,0
+CAND_0042,0,phd,"teamwork, terraform, azure, linux, docker, ansible","Experienced devops engineer with 0 years working with teamwork, terraform, azure",devops_engineer,1
+CAND_0043,7,master,"project management, scrum, leadership, adaptability, communication","Experienced project manager with 7 years working with project management, scrum, leadership",project_manager,1
+CAND_0044,4,high_school,"critical thinking, prototyping, design, problem solving, time management, ui/ux","Experienced designer with 4 years working with critical thinking, prototyping, design",designer,1
+CAND_0045,0,high_school,"critical thinking, problem solving, communication, windows, linux","Experienced system administrator with 0 years working with critical thinking, problem solving, communication",system_administrator,1
+CAND_0046,1,bachelor,"machine learning, excel, communication, sql, r, data visualization, python","Experienced data analyst with 1 years working with machine learning, excel, communication",data_analyst,1
+CAND_0047,7,high_school,"adaptability, react, creativity","Experienced frontend developer with 7 years working with adaptability, react, creativity",frontend_developer,0
+CAND_0048,8,high_school,"pandas, powerbi, excel, problem solving, teamwork, sql, time management","Experienced data analyst with 8 years working with pandas, powerbi, excel",data_analyst,1
+CAND_0049,6,master,"teamwork, html, adaptability, communication, adobe creative suite, css","Experienced designer with 6 years working with teamwork, html, adaptability",designer,0
+CAND_0050,4,high_school,"machine learning, excel, leadership, statistics, communication, sql, data visualization","Experienced data analyst with 4 years working with machine learning, excel, leadership",data_analyst,1
+CAND_0051,2,master,"php, html, adaptability, mongodb, css, javascript, angular","Experienced web developer with 2 years working with php, html, adaptability",web_developer,1
+CAND_0052,0,associate,"problem solving, azure, aws, prometheus, monitoring, docker, linux","Experienced devops engineer with 0 years working with problem solving, azure, aws",devops_engineer,1
+CAND_0053,1,bachelor,"bash, teamwork, security, networking, windows, linux","Experienced system administrator with 1 years working with bash, teamwork, security",system_administrator,1
+CAND_0054,10,master,"teamwork, excel, problem solving, tableau, reporting, time management, data analysis, python","Experienced analyst with 10 years working with teamwork, excel, problem solving",analyst,1
+CAND_0055,5,bachelor,"content writing, problem solving, leadership, communication, video editing, content strategy, analytics, creativity","Experienced content creator with 5 years working with content writing, problem solving, leadership",content_creator,1
+CAND_0056,0,high_school,"php, teamwork, communication, mongodb, angular","Experienced web developer with 0 years working with php, teamwork, communication",web_developer,0
+CAND_0057,5,master,"communication, c#, agile, git, time management, python","Experienced software developer with 5 years working with communication, c#, agile",software_developer,0
+CAND_0058,2,high_school,"critical thinking, design, indesign, problem solving, illustrator, photoshop, adobe creative suite, creativity","Experienced graphic designer with 2 years working with critical thinking, design, indesign",graphic_designer,1
+CAND_0059,1,bachelor,"sem, teamwork, email marketing, digital marketing, communication, time management","Experienced digital marketer with 1 years working with sem, teamwork, email marketing",digital_marketer,1
+CAND_0060,9,phd,"leadership, time management, firebase, java, swift, creativity","Experienced mobile developer with 9 years working with leadership, time management, firebase",mobile_developer,0
+CAND_0061,7,high_school,"html, react, aws, sql, css, postgresql, javascript, creativity","Experienced fullstack developer with 7 years working with html, react, aws",fullstack_developer,1
+CAND_0062,2,phd,"critical thinking, python, agile, time management, programming, java","Experienced software developer with 2 years working with critical thinking, python, agile",software_developer,1
+CAND_0063,1,associate,"critical thinking, quality assurance, bug tracking, adaptability, selenium, testing","Experienced qa engineer with 1 years working with critical thinking, quality assurance, bug tracking",qa_engineer,1
+CAND_0064,1,high_school,"quality assurance, teamwork, creativity, leadership, ci/cd, testing, automation testing, selenium, security testing","Experienced qa engineer with 1 years working with quality assurance, teamwork, creativity",qa_engineer,1
+CAND_0065,1,bachelor,"machine learning, powerbi, leadership, tableau, time management, data visualization, python","Experienced data analyst with 1 years working with machine learning, powerbi, leadership",data_analyst,0
+CAND_0066,3,associate,"problem solving, typescript","Experienced web developer with 3 years working with problem solving, typescript",web_developer,0
+CAND_0067,1,master,"critical thinking, process modeling, powerbi, excel, problem solving, sql, r, time management","Experienced business analyst with 1 years working with critical thinking, process modeling, powerbi",business_analyst,1
+CAND_0068,4,associate,"app store, time management, mobile","Experienced mobile developer with 4 years working with app store, time management, mobile",mobile_developer,1
+CAND_0069,10,phd,"prototyping, design, problem solving, wireframing, figma, ui/ux","Experienced ui ux designer with 10 years working with prototyping, design, problem solving",ui_ux_designer,1
+CAND_0070,6,bachelor,"digital marketing, communication","Experienced digital marketer with 6 years working with digital marketing, communication",digital_marketer,1
+CAND_0071,10,master,"html, vue, adaptability, react, figma, css, javascript","Experienced frontend developer with 10 years working with html, vue, adaptability",frontend_developer,1
+CAND_0072,9,bachelor,"time management, leadership, creativity, monitoring","Experienced system administrator with 9 years working with time management, leadership, creativity",system_administrator,0
+CAND_0073,10,bachelor,"technical skills, creativity","Experienced product manager with 10 years working with technical skills, creativity",product_manager,0
+CAND_0074,7,high_school,"content writing, graphic design, communication","Experienced content creator with 7 years working with content writing, graphic design, communication",content_creator,1
+CAND_0075,1,bachelor,"leadership, communication, agile, creativity, testing","Experienced developer with 1 years working with leadership, communication, agile",developer,0
+CAND_0076,8,high_school,"time management, a/b testing, adaptability","Experienced product manager with 8 years working with time management, a/b testing, adaptability",product_manager,0
+CAND_0077,4,phd,"problem solving, leadership","Experienced business analyst with 4 years working with problem solving, leadership",business_analyst,0
+CAND_0078,8,associate,"sql, business intelligence, creativity, excel","Experienced business analyst with 8 years working with sql, business intelligence, creativity",business_analyst,1
+CAND_0079,0,master,"webpack, responsive design, teamwork, html, vue, adaptability, react, communication, figma, css, javascript","Experienced frontend developer with 0 years working with webpack, responsive design, teamwork",frontend_developer,1
+CAND_0080,11,associate,"leadership, linux, docker, time management, ansible","Experienced devops engineer with 11 years working with leadership, linux, docker",devops_engineer,1
+CAND_0081,5,phd,"teamwork, wireframing, communication, user research, product management, analytics","Experienced product manager with 5 years working with teamwork, wireframing, communication",product_manager,1
+CAND_0082,0,high_school,"pandas, excel, problem solving, leadership, statistics, sql, data visualization, python","Experienced data analyst with 0 years working with pandas, excel, problem solving",data_analyst,1
+CAND_0083,1,phd,"critical thinking, teamwork, html, sass, css, javascript","Experienced frontend developer with 1 years working with critical thinking, teamwork, html",frontend_developer,1
+CAND_0084,9,phd,"critical thinking, problem solving, kotlin, communication, google play, react native, app store","Experienced mobile developer with 9 years working with critical thinking, problem solving, kotlin",mobile_developer,0
+CAND_0085,6,associate,creativity,Experienced fullstack developer with 6 years working with creativity,fullstack_developer,0
+CAND_0086,8,associate,"project management, agile, adaptability, critical thinking","Experienced project manager with 8 years working with project management, agile, adaptability",project_manager,1
+CAND_0087,9,bachelor,"statistics, communication","Experienced data scientist with 9 years working with statistics, communication",data_scientist,0
+CAND_0088,4,high_school,"machine learning, excel, sql, time management, creativity","Experienced data analyst with 4 years working with machine learning, excel, sql",data_analyst,1
+CAND_0089,4,bachelor,"critical thinking, content writing, problem solving, communication, content strategy, wordpress, social media, creativity","Experienced content creator with 4 years working with critical thinking, content writing, problem solving",content_creator,1
+CAND_0090,10,high_school,"project management, critical thinking, leadership, communication, agile, stakeholder management, confluence","Experienced project manager with 10 years working with project management, critical thinking, leadership",project_manager,1
+CAND_0091,4,master,"problem solving, digital marketing, time management, seo, facebook ads, analytics, social media, creativity","Experienced digital marketer with 4 years working with problem solving, digital marketing, time management",digital_marketer,1
+CAND_0092,6,bachelor,"problem solving, api testing, ci/cd","Experienced qa engineer with 6 years working with problem solving, api testing, ci/cd",qa_engineer,0
+CAND_0093,2,associate,"programming, critical thinking, git, time management","Experienced software developer with 2 years working with programming, critical thinking, git",software_developer,1
+CAND_0094,6,high_school,"security, communication, vmware, powershell, creativity","Experienced system administrator with 6 years working with security, communication, vmware",system_administrator,0
+CAND_0095,10,bachelor,"requirements analysis, teamwork, powerbi, tableau, adaptability, communication","Experienced business analyst with 10 years working with requirements analysis, teamwork, powerbi",business_analyst,0
+CAND_0096,6,associate,"teamwork, tableau, adaptability, time management, python","Experienced analyst with 6 years working with teamwork, tableau, adaptability",analyst,0
+CAND_0097,0,phd,"problem solving, css","Experienced designer with 0 years working with problem solving, css",designer,0
+CAND_0098,0,associate,"data visualization, r, communication","Experienced data analyst with 0 years working with data visualization, r, communication",data_analyst,0
+CAND_0099,5,phd,"critical thinking, pandas, teamwork, excel, statistics, sql, data visualization","Experienced data analyst with 5 years working with critical thinking, pandas, teamwork",data_analyst,1
+CAND_0100,0,high_school,"machine learning, problem solving, statistics, tableau, communication, time management, r, data visualization","Experienced data analyst with 0 years working with machine learning, problem solving, statistics",data_analyst,0
+CAND_0101,9,bachelor,critical thinking,Experienced data scientist with 9 years working with critical thinking,data_scientist,0
+CAND_0102,0,phd,"performance testing, creativity","Experienced qa engineer with 0 years working with performance testing, creativity",qa_engineer,0
+CAND_0103,9,associate,"teamwork, problem solving, security, communication, vmware, networking","Experienced system administrator with 9 years working with teamwork, problem solving, security",system_administrator,0
+CAND_0104,0,phd,"programming, git, adaptability, critical thinking","Experienced software developer with 0 years working with programming, git, adaptability",software_developer,1
+CAND_0105,4,phd,"time management, webpack","Experienced web developer with 4 years working with time management, webpack",web_developer,0
+CAND_0106,6,bachelor,"problem solving, adaptability, azure, kubernetes, python, creativity","Experienced backend developer with 6 years working with problem solving, adaptability, azure",backend_developer,0
+CAND_0107,8,high_school,"prototyping, design, problem solving, communication, time management","Experienced designer with 8 years working with prototyping, design, problem solving",designer,1
+CAND_0108,8,associate,"critical thinking, excel, leadership, communication, sql","Experienced business analyst with 8 years working with critical thinking, excel, leadership",business_analyst,1
+CAND_0109,0,phd,"leadership, adaptability, print design, typography","Experienced graphic designer with 0 years working with leadership, adaptability, print design",graphic_designer,0
+CAND_0110,3,associate,"leadership, communication, seo, social media, creativity","Experienced digital marketer with 3 years working with leadership, communication, seo",digital_marketer,0
+CAND_0111,12,master,"roadmap planning, product management, problem solving, communication","Experienced product manager with 12 years working with roadmap planning, product management, problem solving",product_manager,1
+CAND_0112,8,associate,"critical thinking, mobile, kotlin, adaptability, firebase, creativity","Experienced mobile developer with 8 years working with critical thinking, mobile, kotlin",mobile_developer,1
+CAND_0113,1,bachelor,"critical thinking, leadership, performance testing, creativity","Experienced qa engineer with 1 years working with critical thinking, leadership, performance testing",qa_engineer,0
+CAND_0114,7,phd,"critical thinking, machine learning, communication, r, data visualization","Experienced data analyst with 7 years working with critical thinking, machine learning, communication",data_analyst,0
+CAND_0115,5,high_school,"teamwork, email marketing, digital marketing, adaptability, social media","Experienced digital marketer with 5 years working with teamwork, email marketing, digital marketing",digital_marketer,1
+CAND_0116,3,master,"php, problem solving, api, adaptability, sql, nodejs","Experienced backend developer with 3 years working with php, problem solving, api",backend_developer,1
+CAND_0117,10,high_school,"wordpress, teamwork, copywriting, problem solving, communication, content strategy, social media","Experienced content creator with 10 years working with wordpress, teamwork, copywriting",content_creator,0
+CAND_0118,5,associate,"problem solving, leadership, prototyping","Experienced designer with 5 years working with problem solving, leadership, prototyping",designer,0
+CAND_0119,0,high_school,"machine learning, teamwork, excel, problem solving, statistics, tableau, communication, sql, python","Experienced data analyst with 0 years working with machine learning, teamwork, excel",data_analyst,1
+CAND_0120,6,associate,"teamwork, leadership, adaptability, video editing, seo","Experienced content creator with 6 years working with teamwork, leadership, adaptability",content_creator,0
+CAND_0121,4,associate,teamwork,Experienced data analyst with 4 years working with teamwork,data_analyst,0
+CAND_0122,0,phd,"mobile, communication, creativity","Experienced mobile developer with 0 years working with mobile, communication, creativity",mobile_developer,1
+CAND_0123,7,bachelor,"time management, windows, teamwork, linux","Experienced system administrator with 7 years working with time management, windows, teamwork",system_administrator,1
+CAND_0124,1,bachelor,"mobile, flutter, java, swift, creativity","Experienced mobile developer with 1 years working with mobile, flutter, java",mobile_developer,1
+CAND_0125,6,phd,"excel, leadership, communication, sql, agile","Experienced business analyst with 6 years working with excel, leadership, communication",business_analyst,1
+CAND_0126,11,associate,communication,Experienced data scientist with 11 years working with communication,data_scientist,0
+CAND_0127,2,high_school,creativity,Experienced project manager with 2 years working with creativity,project_manager,0
+CAND_0128,3,master,"teamwork, terraform, aws, prometheus, communication, kubernetes, jenkins, creativity","Experienced devops engineer with 3 years working with teamwork, terraform, aws",devops_engineer,0
+CAND_0129,8,high_school,"teamwork, webpack, communication, sass","Experienced frontend developer with 8 years working with teamwork, webpack, communication",frontend_developer,0
+CAND_0130,2,bachelor,"critical thinking, html, sql, css, javascript, creativity","Experienced fullstack developer with 2 years working with critical thinking, html, sql",fullstack_developer,1
+CAND_0131,9,associate,"content marketing, sem, digital marketing, seo, social media, creativity","Experienced digital marketer with 9 years working with content marketing, sem, digital marketing",digital_marketer,1
+CAND_0132,2,high_school,"technical skills, teamwork, communication, agile, product management, analytics","Experienced product manager with 2 years working with technical skills, teamwork, communication",product_manager,1
+CAND_0133,0,associate,"critical thinking, teamwork, react, docker, time management","Experienced fullstack developer with 0 years working with critical thinking, teamwork, react",fullstack_developer,0
+CAND_0134,5,master,"time management, illustrator, photoshop","Experienced graphic designer with 5 years working with time management, illustrator, photoshop",graphic_designer,0
+CAND_0135,11,phd,"critical thinking, html, sql, css, time management, javascript, python, creativity","Experienced fullstack developer with 11 years working with critical thinking, html, sql",fullstack_developer,1
+CAND_0136,2,high_school,"problem solving, content marketing, digital marketing","Experienced digital marketer with 2 years working with problem solving, content marketing, digital marketing",digital_marketer,1
+CAND_0137,0,bachelor,"active directory, problem solving, security, communication, powershell, networking","Experienced system administrator with 0 years working with active directory, problem solving, security",system_administrator,0
+CAND_0138,5,high_school,"html, adaptability, react, communication, nodejs, css, javascript, angular","Experienced web developer with 5 years working with html, adaptability, react",web_developer,1
+CAND_0139,8,phd,"critical thinking, google ads","Experienced digital marketer with 8 years working with critical thinking, google ads",digital_marketer,0
+CAND_0140,1,phd,"content writing, problem solving, communication, video editing, time management, wordpress, social media, creativity","Experienced content creator with 1 years working with content writing, problem solving, communication",content_creator,1
+CAND_0141,1,phd,"teamwork, bug tracking, leadership, api testing, ci/cd, selenium","Experienced qa engineer with 1 years working with teamwork, bug tracking, leadership",qa_engineer,0
+CAND_0142,3,associate,"teamwork, terraform, linux, docker, creativity, ansible","Experienced devops engineer with 3 years working with teamwork, terraform, linux",devops_engineer,1
+CAND_0143,9,master,"prototyping, design, teamwork, problem solving, adobe creative suite, ui/ux","Experienced designer with 9 years working with prototyping, design, teamwork",designer,1
+CAND_0144,10,bachelor,"bash, adaptability, communication, monitoring, vmware, powershell, networking, windows, linux","Experienced system administrator with 10 years working with bash, adaptability, communication",system_administrator,1
+CAND_0145,1,phd,"email marketing, digital marketing, time management, seo, analytics, social media","Experienced digital marketer with 1 years working with email marketing, digital marketing, time management",digital_marketer,1
+CAND_0146,3,high_school,problem solving,Experienced fullstack developer with 3 years working with problem solving,fullstack_developer,0
+CAND_0147,1,high_school,"vue, typescript, communication, sass, creativity","Experienced frontend developer with 1 years working with vue, typescript, communication",frontend_developer,0
+CAND_0148,9,phd,"critical thinking, teamwork, communication, agile, product management, sql, analytics","Experienced product manager with 9 years working with critical thinking, teamwork, communication",product_manager,1
+CAND_0149,11,bachelor,"technical skills, leadership, communication, sql, time management","Experienced product manager with 11 years working with technical skills, leadership, communication",product_manager,0
+CAND_0150,8,master,"prototyping, problem solving, wireframing, communication, adobe creative suite, css, sketch","Experienced ui ux designer with 8 years working with prototyping, problem solving, wireframing",ui_ux_designer,0
+CAND_0151,3,phd,"statistics, communication","Experienced data analyst with 3 years working with statistics, communication",data_analyst,0
+CAND_0152,9,master,"critical thinking, facebook ads, sem, communication","Experienced digital marketer with 9 years working with critical thinking, facebook ads, sem",digital_marketer,0
+CAND_0153,1,master,"leadership, adaptability, react","Experienced frontend developer with 1 years working with leadership, adaptability, react",frontend_developer,0
+CAND_0154,1,high_school,"sql, leadership, python, excel","Experienced data analyst with 1 years working with sql, leadership, python",data_analyst,1
+CAND_0155,0,high_school,"performance testing, bug tracking, leadership, adaptability, automation testing, security testing","Experienced qa engineer with 0 years working with performance testing, bug tracking, leadership",qa_engineer,0
+CAND_0156,9,phd,"sql, adaptability, r, excel","Experienced business analyst with 9 years working with sql, adaptability, r",business_analyst,1
+CAND_0157,6,master,"machine learning, powerbi, excel, sql, time management","Experienced data analyst with 6 years working with machine learning, powerbi, excel",data_analyst,1
+CAND_0158,0,master,"requirements analysis, powerbi, excel, problem solving, teamwork, leadership, sql, r, python","Experienced business analyst with 0 years working with requirements analysis, powerbi, excel",business_analyst,1
+CAND_0159,8,master,"mobile, problem solving, kotlin, adaptability, flutter, app store, creativity","Experienced mobile developer with 8 years working with mobile, problem solving, kotlin",mobile_developer,1
+CAND_0160,0,phd,"teamwork, flutter, google play, react native, java","Experienced mobile developer with 0 years working with teamwork, flutter, google play",mobile_developer,0
+CAND_0161,1,bachelor,"critical thinking, app store, flutter, time management, firebase, java, swift","Experienced mobile developer with 1 years working with critical thinking, app store, flutter",mobile_developer,0
+CAND_0162,1,master,"adaptability, time management, docker, java, python","Experienced software developer with 1 years working with adaptability, time management, docker",software_developer,0
+CAND_0163,1,high_school,"teamwork, api, sql, nodejs, docker","Experienced backend developer with 1 years working with teamwork, api, sql",backend_developer,1
+CAND_0164,0,bachelor,"microservices, teamwork","Experienced backend developer with 0 years working with microservices, teamwork",backend_developer,0
+CAND_0165,9,phd,"microservices, teamwork, problem solving, communication, nodejs","Experienced fullstack developer with 9 years working with microservices, teamwork, problem solving",fullstack_developer,0
+CAND_0166,2,master,"critical thinking, tensorflow, problem solving, statistics, communication, numpy, scipy","Experienced data scientist with 2 years working with critical thinking, tensorflow, problem solving",data_scientist,0
+CAND_0167,4,master,"html, mongodb, css, postgresql, time management, javascript","Experienced web developer with 4 years working with html, mongodb, css",web_developer,1
+CAND_0168,6,high_school,"problem solving, google ads, adaptability, time management, facebook ads, analytics","Experienced digital marketer with 6 years working with problem solving, google ads, adaptability",digital_marketer,0
+CAND_0169,7,phd,"excel, adaptability, sql, agile, r","Experienced business analyst with 7 years working with excel, adaptability, sql",business_analyst,1
+CAND_0170,10,master,"mobile, teamwork, push notifications, kotlin, leadership, flutter, firebase, react native","Experienced mobile developer with 10 years working with mobile, teamwork, push notifications",mobile_developer,1
+CAND_0171,7,master,"critical thinking, teamwork, html, sql, css, docker, time management, javascript","Experienced fullstack developer with 7 years working with critical thinking, teamwork, html",fullstack_developer,1
+CAND_0172,4,master,"html, leadership, vue, adaptability, communication, figma, css, javascript, angular","Experienced frontend developer with 4 years working with html, leadership, vue",frontend_developer,1
+CAND_0173,8,bachelor,"critical thinking, problem solving, leadership, docker, linux","Experienced devops engineer with 8 years working with critical thinking, problem solving, leadership",devops_engineer,1
+CAND_0174,4,high_school,"design, indesign, branding, communication, photoshop, adobe creative suite","Experienced graphic designer with 4 years working with design, indesign, branding",graphic_designer,1
+CAND_0175,1,phd,"design, indesign, branding, illustrator, color theory, adobe creative suite, print design, creativity","Experienced graphic designer with 1 years working with design, indesign, branding",graphic_designer,1
+CAND_0176,1,high_school,"roadmap planning, time management, communication, user research","Experienced product manager with 1 years working with roadmap planning, time management, communication",product_manager,0
+CAND_0177,6,phd,"leadership, illustrator, creativity, indesign","Experienced graphic designer with 6 years working with leadership, illustrator, creativity",graphic_designer,0
+CAND_0178,2,bachelor,"teamwork, html, communication, css, javascript, creativity","Experienced web developer with 2 years working with teamwork, html, communication",web_developer,1
+CAND_0179,0,high_school,"ci/cd, c#, agile, time management, java, python","Experienced software developer with 0 years working with ci/cd, c#, agile",software_developer,0
+CAND_0180,7,master,"critical thinking, teamwork, aws, monitoring, kubernetes, ansible","Experienced devops engineer with 7 years working with critical thinking, teamwork, aws",devops_engineer,0
+CAND_0181,9,phd,"pytorch, hadoop, teamwork, communication","Experienced data scientist with 9 years working with pytorch, hadoop, teamwork",data_scientist,0
+CAND_0182,1,phd,"critical thinking, leadership, photoshop, indesign","Experienced graphic designer with 1 years working with critical thinking, leadership, photoshop",graphic_designer,0
+CAND_0183,8,bachelor,"powerbi, excel, sql, r, creativity","Experienced data analyst with 8 years working with powerbi, excel, sql",data_analyst,1
+CAND_0184,3,associate,"roadmap planning, technical skills, teamwork, communication, agile, product management, analytics","Experienced product manager with 3 years working with roadmap planning, technical skills, teamwork",product_manager,1
+CAND_0185,8,associate,"programming, time management, java, critical thinking","Experienced software developer with 8 years working with programming, time management, java",software_developer,1
+CAND_0186,9,phd,"teamwork, leadership, firebase, app store, creativity","Experienced mobile developer with 9 years working with teamwork, leadership, firebase",mobile_developer,0
+CAND_0187,0,associate,"teamwork, problem solving, adaptability, sql, python","Experienced data scientist with 0 years working with teamwork, problem solving, adaptability",data_scientist,1
+CAND_0188,0,phd,"critical thinking, design, teamwork, html, user research, adobe creative suite, sketch, ui/ux","Experienced ui ux designer with 0 years working with critical thinking, design, teamwork",ui_ux_designer,1
+CAND_0189,4,associate,"quality assurance, performance testing, creativity, testing","Experienced qa engineer with 4 years working with quality assurance, performance testing, creativity",qa_engineer,1
+CAND_0190,5,master,"problem solving, adaptability, python","Experienced backend developer with 5 years working with problem solving, adaptability, python",backend_developer,0
+CAND_0191,6,high_school,"sql, c#, api, problem solving","Experienced backend developer with 6 years working with sql, c#, api",backend_developer,1
+CAND_0192,1,master,"project management, teamwork, time management, adaptability","Experienced project manager with 1 years working with project management, teamwork, time management",project_manager,1
+CAND_0193,5,master,"java, teamwork, agile, sql, programming, python, testing","Experienced developer with 5 years working with java, teamwork, agile",developer,1
+CAND_0194,1,master,"mobile, teamwork, react native, java, swift, creativity","Experienced mobile developer with 1 years working with mobile, teamwork, react native",mobile_developer,1
+CAND_0195,9,associate,"critical thinking, prototyping, leadership, sketch, creativity","Experienced ui ux designer with 9 years working with critical thinking, prototyping, leadership",ui_ux_designer,0
+CAND_0196,2,associate,"content writing, problem solving, communication, time management, wordpress, creativity","Experienced content creator with 2 years working with content writing, problem solving, communication",content_creator,1
+CAND_0197,6,associate,"go, api, adaptability, communication, sql, creativity","Experienced backend developer with 6 years working with go, api, adaptability",backend_developer,1
+CAND_0198,9,bachelor,"leadership, confluence, communication","Experienced project manager with 9 years working with leadership, confluence, communication",project_manager,0
+CAND_0199,5,associate,"machine learning, pandas, powerbi, teamwork, leadership, tableau, python, creativity","Experienced data analyst with 5 years working with machine learning, pandas, powerbi",data_analyst,0
+CAND_0200,10,master,"design, teamwork, html, figma, adobe creative suite, css, time management, sketch, ui/ux","Experienced ui ux designer with 10 years working with design, teamwork, html",ui_ux_designer,1
+CAND_0201,0,associate,"agile, leadership, tableau","Experienced business analyst with 0 years working with agile, leadership, tableau",business_analyst,0
+CAND_0202,7,bachelor,"sql, critical thinking, problem solving, excel","Experienced business analyst with 7 years working with sql, critical thinking, problem solving",business_analyst,1
+CAND_0203,10,bachelor,"programming, leadership","Experienced developer with 10 years working with programming, leadership",developer,1
+CAND_0204,10,bachelor,"critical thinking, powerbi, excel, statistics, tableau, communication, sql, data analysis","Experienced analyst with 10 years working with critical thinking, powerbi, excel",analyst,1
+CAND_0205,9,bachelor,"design, indesign, teamwork, leadership, web design, adaptability, adobe creative suite, typography","Experienced graphic designer with 9 years working with design, indesign, teamwork",graphic_designer,1
+CAND_0206,9,associate,"webpack, vue, time management, mongodb","Experienced web developer with 9 years working with webpack, vue, time management",web_developer,0
+CAND_0207,1,phd,"webpack, teamwork, html, leadership, vue, problem solving, react, css, javascript, typescript","Experienced frontend developer with 1 years working with webpack, teamwork, html",frontend_developer,1
+CAND_0208,0,high_school,"quality assurance, teamwork, problem solving, bug tracking, api testing, ci/cd, communication, manual testing, testing","Experienced qa engineer with 0 years working with quality assurance, teamwork, problem solving",qa_engineer,1
+CAND_0209,2,associate,"time management, problem solving, teamwork","Experienced devops engineer with 2 years working with time management, problem solving, teamwork",devops_engineer,0
+CAND_0210,9,associate,"problem solving, leadership, statistics, sql, time management","Experienced analyst with 9 years working with problem solving, leadership, statistics",analyst,0
+CAND_0211,6,master,"push notifications, kotlin, adaptability, flutter, google play","Experienced mobile developer with 6 years working with push notifications, kotlin, adaptability",mobile_developer,0
+CAND_0212,0,associate,"teamwork, statistics, r, powerbi","Experienced analyst with 0 years working with teamwork, statistics, r",analyst,0
+CAND_0213,0,bachelor,"scrum, jira, leadership, adaptability, agile, time management, confluence","Experienced project manager with 0 years working with scrum, jira, leadership",project_manager,0
+CAND_0214,8,master,"data analysis, statistics, creativity, excel","Experienced analyst with 8 years working with data analysis, statistics, creativity",analyst,1
+CAND_0215,3,phd,"quality assurance, teamwork, leadership, communication, automation testing, testing","Experienced qa engineer with 3 years working with quality assurance, teamwork, leadership",qa_engineer,1
+CAND_0216,0,high_school,"quality assurance, problem solving, adaptability, testing, manual testing, security testing","Experienced qa engineer with 0 years working with quality assurance, problem solving, adaptability",qa_engineer,1
+CAND_0217,5,associate,"technical skills, teamwork, communication, agile, product management, time management, analytics","Experienced product manager with 5 years working with technical skills, teamwork, communication",product_manager,1
+CAND_0218,3,master,"firebase, adaptability, mobile, swift","Experienced mobile developer with 3 years working with firebase, adaptability, mobile",mobile_developer,1
+CAND_0219,0,bachelor,"pandas, excel, problem solving, adaptability, sql, data visualization, python","Experienced data analyst with 0 years working with pandas, excel, problem solving",data_analyst,1
+CAND_0220,1,high_school,"critical thinking, design, leadership, web design, adobe creative suite","Experienced graphic designer with 1 years working with critical thinking, design, leadership",graphic_designer,1
+CAND_0221,0,high_school,"critical thinking, teamwork, adaptability, programming, javascript, java","Experienced developer with 0 years working with critical thinking, teamwork, adaptability",developer,1
+CAND_0222,1,high_school,"performance testing, communication, automation testing, selenium, security testing","Experienced qa engineer with 1 years working with performance testing, communication, automation testing",qa_engineer,0
+CAND_0223,3,associate,"critical thinking, machine learning, statistics, communication, time management","Experienced data scientist with 3 years working with critical thinking, machine learning, statistics",data_scientist,0
+CAND_0224,9,high_school,"app store, google play, adaptability, communication","Experienced mobile developer with 9 years working with app store, google play, adaptability",mobile_developer,0
+CAND_0225,1,associate,"communication, adaptability, networking, teamwork","Experienced system administrator with 1 years working with communication, adaptability, networking",system_administrator,0
+CAND_0226,2,high_school,"teamwork, excel, tableau, communication, sql, creativity","Experienced business analyst with 2 years working with teamwork, excel, tableau",business_analyst,1
+CAND_0227,2,associate,"html, problem solving, adaptability, css, javascript, creativity","Experienced web developer with 2 years working with html, problem solving, adaptability",web_developer,1
+CAND_0228,3,phd,"microservices, nodejs, creativity, critical thinking","Experienced fullstack developer with 3 years working with microservices, nodejs, creativity",fullstack_developer,0
+CAND_0229,5,phd,"problem solving, kotlin, flutter, time management, swift","Experienced mobile developer with 5 years working with problem solving, kotlin, flutter",mobile_developer,0
+CAND_0230,0,associate,"critical thinking, security, communication, vmware, time management, powershell, networking, windows, linux","Experienced system administrator with 0 years working with critical thinking, security, communication",system_administrator,1
+CAND_0231,0,high_school,"programming, leadership, c#, python","Experienced software developer with 0 years working with programming, leadership, c#",software_developer,1
+CAND_0232,8,associate,"project management, risk management, stakeholder management, teamwork","Experienced project manager with 8 years working with project management, risk management, stakeholder management",project_manager,1
+CAND_0233,5,bachelor,"critical thinking, business intelligence, tableau, powerbi","Experienced business analyst with 5 years working with critical thinking, business intelligence, tableau",business_analyst,0
+CAND_0234,5,bachelor,"critical thinking, microservices, teamwork","Experienced fullstack developer with 5 years working with critical thinking, microservices, teamwork",fullstack_developer,0
+CAND_0235,0,high_school,"teamwork, html, communication, css, time management, javascript, angular","Experienced web developer with 0 years working with teamwork, html, communication",web_developer,1
+CAND_0236,2,high_school,"communication, agile, programming, javascript, python, testing","Experienced developer with 2 years working with communication, agile, programming",developer,1
+CAND_0237,5,bachelor,"time management, leadership","Experienced developer with 5 years working with time management, leadership",developer,0
+CAND_0238,8,associate,"critical thinking, gitlab ci, communication, docker, jenkins, linux","Experienced devops engineer with 8 years working with critical thinking, gitlab ci, communication",devops_engineer,1
+CAND_0239,3,associate,"project management, teamwork, adaptability, stakeholder management, time management, pmp","Experienced project manager with 3 years working with project management, teamwork, adaptability",project_manager,1
+CAND_0240,3,associate,"teamwork, html, problem solving, figma, adobe creative suite, css","Experienced designer with 3 years working with teamwork, html, problem solving",designer,0
+CAND_0241,3,phd,"adaptability, aws, docker, java, creativity","Experienced backend developer with 3 years working with adaptability, aws, docker",backend_developer,0
+CAND_0242,0,bachelor,"java, agile, git, teamwork","Experienced developer with 0 years working with java, agile, git",developer,0
+CAND_0243,5,bachelor,"excel, leadership, sql, r, reporting, time management, data analysis, creativity","Experienced analyst with 5 years working with excel, leadership, sql",analyst,1
+CAND_0244,3,bachelor,"leadership, r, python, teamwork","Experienced analyst with 3 years working with leadership, r, python",analyst,0
+CAND_0245,6,high_school,"design, html, leadership, adaptability, communication, adobe creative suite, css, ui/ux","Experienced ui ux designer with 6 years working with design, html, leadership",ui_ux_designer,1
+CAND_0246,9,high_school,"problem solving, kotlin, mobile, leadership","Experienced mobile developer with 9 years working with problem solving, kotlin, mobile",mobile_developer,1
+CAND_0247,9,master,"critical thinking, communication, machine learning, pandas","Experienced data scientist with 9 years working with critical thinking, communication, machine learning",data_scientist,0
+CAND_0248,8,associate,"teamwork, python, adaptability, time management, programming, javascript, java, testing","Experienced developer with 8 years working with teamwork, python, adaptability",developer,1
+CAND_0249,1,phd,"teamwork, problem solving, flutter, java, creativity","Experienced mobile developer with 1 years working with teamwork, problem solving, flutter",mobile_developer,0
+CAND_0250,2,associate,"excel, adaptability, communication, reporting, data analysis, python, creativity","Experienced analyst with 2 years working with excel, adaptability, communication",analyst,1
+CAND_0251,9,bachelor,"problem solving, c#, programming, javascript, python","Experienced software developer with 9 years working with problem solving, c#, programming",software_developer,1
+CAND_0252,0,master,"time management, machine learning, python, critical thinking","Experienced data analyst with 0 years working with time management, machine learning, python",data_analyst,0
+CAND_0253,8,phd,"teamwork, design, problem solving, adobe creative suite, creativity","Experienced designer with 8 years working with teamwork, design, problem solving",designer,1
+CAND_0254,5,associate,"critical thinking, agile, programming, creativity, testing","Experienced developer with 5 years working with critical thinking, agile, programming",developer,1
+CAND_0255,0,phd,"design, color theory, web design, adaptability, adobe creative suite","Experienced graphic designer with 0 years working with design, color theory, web design",graphic_designer,1
+CAND_0256,2,phd,"critical thinking, powerbi, excel, teamwork, sql, business intelligence, python, creativity","Experienced business analyst with 2 years working with critical thinking, powerbi, excel",business_analyst,1
+CAND_0257,9,high_school,"html, problem solving, leadership, sass, css, javascript","Experienced frontend developer with 9 years working with html, problem solving, leadership",frontend_developer,1
+CAND_0258,2,associate,"teamwork, creativity, html, problem solving, react, nodejs, css, postgresql, javascript, typescript","Experienced web developer with 2 years working with teamwork, creativity, html",web_developer,1
+CAND_0259,7,phd,teamwork,Experienced qa engineer with 7 years working with teamwork,qa_engineer,0
+CAND_0260,5,master,"critical thinking, leadership, adaptability, agile, programming, testing","Experienced developer with 5 years working with critical thinking, leadership, adaptability",developer,1
+CAND_0261,2,bachelor,"java, time management, ci/cd, testing","Experienced software developer with 2 years working with java, time management, ci/cd",software_developer,0
+CAND_0262,9,high_school,"critical thinking, powerbi, excel, leadership, statistics, reporting, data analysis, python, creativity","Experienced analyst with 9 years working with critical thinking, powerbi, excel",analyst,1
+CAND_0263,6,phd,"microservices, php, leadership, c#, java","Experienced backend developer with 6 years working with microservices, php, leadership",backend_developer,0
+CAND_0264,2,associate,"teamwork, problem solving, c#, c++, agile, time management, programming, java","Experienced software developer with 2 years working with teamwork, problem solving, c#",software_developer,1
+CAND_0265,6,associate,"process modeling, powerbi, teamwork, tableau, business intelligence, r, creativity","Experienced business analyst with 6 years working with process modeling, powerbi, teamwork",business_analyst,0
+CAND_0266,2,master,"leadership, adaptability, seo, content strategy, social media","Experienced content creator with 2 years working with leadership, adaptability, seo",content_creator,0
+CAND_0267,0,high_school,"design, html, leadership, problem solving, time management","Experienced designer with 0 years working with design, html, leadership",designer,1
+CAND_0268,9,master,"critical thinking, technical skills, leadership, communication, sql, product management","Experienced product manager with 9 years working with critical thinking, technical skills, leadership",product_manager,1
+CAND_0269,5,phd,"teamwork, html, adaptability, communication, css, javascript","Experienced frontend developer with 5 years working with teamwork, html, adaptability",frontend_developer,1
+CAND_0270,6,master,"critical thinking, problem solving, teamwork","Experienced graphic designer with 6 years working with critical thinking, problem solving, teamwork",graphic_designer,0
+CAND_0271,0,high_school,"programming, c++, problem solving, docker","Experienced software developer with 0 years working with programming, c++, problem solving",software_developer,1
+CAND_0272,7,bachelor,"project management, risk management, leadership, adaptability, agile, confluence","Experienced project manager with 7 years working with project management, risk management, leadership",project_manager,1
+CAND_0273,5,associate,"teamwork, excel, communication, sql, python","Experienced data analyst with 5 years working with teamwork, excel, communication",data_analyst,1
+CAND_0274,3,bachelor,"critical thinking, design, creativity, leadership, figma, adobe creative suite, ui/ux","Experienced ui ux designer with 3 years working with critical thinking, design, creativity",ui_ux_designer,1
+CAND_0275,4,bachelor,"teamwork, digital marketing, time management, seo, facebook ads, analytics","Experienced digital marketer with 4 years working with teamwork, digital marketing, time management",digital_marketer,1
+CAND_0276,4,associate,"leadership, adaptability, communication, c#, c++, docker, programming, python","Experienced software developer with 4 years working with leadership, adaptability, communication",software_developer,1
+CAND_0277,0,master,"critical thinking, php, api, aws, communication, sql, nodejs","Experienced backend developer with 0 years working with critical thinking, php, api",backend_developer,1
+CAND_0278,2,high_school,"critical thinking, php, html, problem solving, react, nodejs, mongodb, css, javascript, creativity","Experienced web developer with 2 years working with critical thinking, php, html",web_developer,1
+CAND_0279,10,bachelor,"time management, problem solving, critical thinking","Experienced mobile developer with 10 years working with time management, problem solving, critical thinking",mobile_developer,0
+CAND_0280,3,master,"critical thinking, mobile, problem solving, adaptability, flutter","Experienced mobile developer with 3 years working with critical thinking, mobile, problem solving",mobile_developer,1
+CAND_0281,3,associate,"bash, hyper-v, communication, vmware, networking, creativity","Experienced system administrator with 3 years working with bash, hyper-v, communication",system_administrator,0
+CAND_0282,7,master,"content writing, social media, communication, creativity","Experienced content creator with 7 years working with content writing, social media, communication",content_creator,1
+CAND_0283,8,phd,"stakeholder management, teamwork, jira, creativity","Experienced project manager with 8 years working with stakeholder management, teamwork, jira",project_manager,0
+CAND_0284,3,phd,"critical thinking, react, teamwork","Experienced web developer with 3 years working with critical thinking, react, teamwork",web_developer,0
+CAND_0285,9,master,"microservices, php, problem solving, c#, kubernetes, java","Experienced backend developer with 9 years working with microservices, php, problem solving",backend_developer,0
+CAND_0286,12,bachelor,"teamwork, html, adaptability, sql, css, docker, javascript","Experienced fullstack developer with 12 years working with teamwork, html, adaptability",fullstack_developer,1
+CAND_0287,6,master,"scipy, machine learning, communication","Experienced data scientist with 6 years working with scipy, machine learning, communication",data_scientist,0
+CAND_0288,0,bachelor,"critical thinking, problem solving, security, powershell, networking","Experienced system administrator with 0 years working with critical thinking, problem solving, security",system_administrator,0
+CAND_0289,10,high_school,"problem solving, time management, critical thinking","Experienced devops engineer with 10 years working with problem solving, time management, critical thinking",devops_engineer,0
+CAND_0290,9,associate,"java, google play, adaptability, swift","Experienced mobile developer with 9 years working with java, google play, adaptability",mobile_developer,0
+CAND_0291,4,associate,"html, problem solving, adobe creative suite, design","Experienced designer with 4 years working with html, problem solving, adobe creative suite",designer,1
+CAND_0292,1,bachelor,"sql, leadership, adaptability, python","Experienced data scientist with 1 years working with sql, leadership, adaptability",data_scientist,1
+CAND_0293,3,high_school,"teamwork, html, docker, aws, sql, mongodb, css, postgresql, time management, javascript, python, creativity","Experienced fullstack developer with 3 years working with teamwork, html, docker",fullstack_developer,1
+CAND_0294,2,phd,"teamwork, leadership, c++, programming, creativity","Experienced software developer with 2 years working with teamwork, leadership, c++",software_developer,1
+CAND_0295,10,bachelor,"teamwork, powershell, communication, security","Experienced system administrator with 10 years working with teamwork, powershell, communication",system_administrator,0
+CAND_0296,0,bachelor,"requirements analysis, teamwork, excel, tableau, adaptability, communication, sql, agile, business intelligence, python","Experienced business analyst with 0 years working with requirements analysis, teamwork, excel",business_analyst,1
+CAND_0297,6,bachelor,"teamwork, problem solving, python, git, programming, javascript, java, creativity, testing","Experienced developer with 6 years working with teamwork, problem solving, python",developer,1
+CAND_0298,2,bachelor,"critical thinking, microservices, postgresql, adaptability, react, docker","Experienced fullstack developer with 2 years working with critical thinking, microservices, postgresql",fullstack_developer,0
+CAND_0299,7,phd,"copywriting, problem solving, time management, content strategy, graphic design, seo, wordpress","Experienced content creator with 7 years working with copywriting, problem solving, time management",content_creator,0
+CAND_0300,1,associate,"critical thinking, problem solving, time management, git, programming, java, testing","Experienced developer with 1 years working with critical thinking, problem solving, time management",developer,1
+CAND_0301,4,master,"pandas, problem solving, hadoop, statistics, leadership, communication, scipy","Experienced data scientist with 4 years working with pandas, problem solving, hadoop",data_scientist,0
+CAND_0302,0,associate,"problem solving, docker, terraform, linux","Experienced devops engineer with 0 years working with problem solving, docker, terraform",devops_engineer,1
+CAND_0303,4,high_school,"critical thinking, security, communication, windows, linux","Experienced system administrator with 4 years working with critical thinking, security, communication",system_administrator,1
+CAND_0304,3,bachelor,"quality assurance, bug tracking, ci/cd, adaptability, communication, manual testing, selenium, testing","Experienced qa engineer with 3 years working with quality assurance, bug tracking, ci/cd",qa_engineer,1
+CAND_0305,7,phd,"quality assurance, leadership, time management, automation testing, testing","Experienced qa engineer with 7 years working with quality assurance, leadership, time management",qa_engineer,1
+CAND_0306,7,bachelor,"problem solving, statistics, communication, sql, python","Experienced data scientist with 7 years working with problem solving, statistics, communication",data_scientist,1
+CAND_0307,3,phd,"microservices, react, communication, nodejs, mongodb, devops","Experienced fullstack developer with 3 years working with microservices, react, communication",fullstack_developer,0
+CAND_0308,6,master,"design, figma, adobe creative suite, time management, creativity","Experienced designer with 6 years working with design, figma, adobe creative suite",designer,1
+CAND_0309,9,phd,"html, docker, communication, sql, mongodb, css, postgresql, devops, javascript","Experienced fullstack developer with 9 years working with html, docker, communication",fullstack_developer,1
+CAND_0310,8,phd,"problem solving, adaptability, time management","Experienced analyst with 8 years working with problem solving, adaptability, time management",analyst,0
+CAND_0311,8,high_school,"bash, active directory, security, time management, powershell, windows, linux","Experienced system administrator with 8 years working with bash, active directory, security",system_administrator,1
+CAND_0312,2,bachelor,"design, web design, adaptability, adobe creative suite, print design","Experienced graphic designer with 2 years working with design, web design, adaptability",graphic_designer,1
+CAND_0313,9,phd,"programming, communication, ci/cd, creativity","Experienced software developer with 9 years working with programming, communication, ci/cd",software_developer,1
+CAND_0314,0,phd,"time management, bash, communication, critical thinking","Experienced system administrator with 0 years working with time management, bash, communication",system_administrator,0
+CAND_0315,2,master,"hadoop, teamwork, communication, deep learning","Experienced data scientist with 2 years working with hadoop, teamwork, communication",data_scientist,0
+CAND_0316,7,phd,"design, teamwork, web design, communication, adobe creative suite, time management","Experienced graphic designer with 7 years working with design, teamwork, web design",graphic_designer,1
+CAND_0317,9,bachelor,"content writing, teamwork, adaptability, communication, video editing, time management, wordpress, social media","Experienced content creator with 9 years working with content writing, teamwork, adaptability",content_creator,1
+CAND_0318,0,phd,"problem solving, ui/ux, figma, design","Experienced designer with 0 years working with problem solving, ui/ux, figma",designer,1
+CAND_0319,2,bachelor,"php, leadership, api, sql, c#","Experienced backend developer with 2 years working with php, leadership, api",backend_developer,1
+CAND_0320,7,bachelor,"pandas, problem solving, statistics, adaptability, time management, data visualization","Experienced data analyst with 7 years working with pandas, problem solving, statistics",data_analyst,0
+CAND_0321,7,associate,"leadership, azure, docker","Experienced backend developer with 7 years working with leadership, azure, docker",backend_developer,0
+CAND_0322,2,associate,"responsive design, teamwork, adaptability, react, time management, angular","Experienced frontend developer with 2 years working with responsive design, teamwork, adaptability",frontend_developer,0
+CAND_0323,3,phd,"azure, communication, monitoring, prometheus, time management, creativity","Experienced devops engineer with 3 years working with azure, communication, monitoring",devops_engineer,0
+CAND_0324,7,high_school,"quality assurance, ci/cd, adaptability, creativity, testing","Experienced qa engineer with 7 years working with quality assurance, ci/cd, adaptability",qa_engineer,1
+CAND_0325,8,high_school,"critical thinking, powerbi, excel, teamwork, tableau, data analysis","Experienced analyst with 8 years working with critical thinking, powerbi, excel",analyst,1
+CAND_0326,3,associate,"critical thinking, content writing, problem solving, communication, graphic design, seo, content strategy, analytics, social media, creativity","Experienced content creator with 3 years working with critical thinking, content writing, problem solving",content_creator,1
+CAND_0327,9,high_school,"leadership, adaptability, azure, communication, aws, c#, nodejs","Experienced backend developer with 9 years working with leadership, adaptability, azure",backend_developer,0
+CAND_0328,8,high_school,"critical thinking, confluence","Experienced project manager with 8 years working with critical thinking, confluence",project_manager,0
+CAND_0329,3,phd,"teamwork, design, leadership, adaptability, figma, ui/ux","Experienced designer with 3 years working with teamwork, design, leadership",designer,1
+CAND_0330,6,associate,"roadmap planning, technical skills, teamwork, communication, product management, time management, creativity","Experienced product manager with 6 years working with roadmap planning, technical skills, teamwork",product_manager,1
+CAND_0331,5,high_school,"leadership, ci/cd, c++, time management, programming, creativity","Experienced software developer with 5 years working with leadership, ci/cd, c++",software_developer,1
+CAND_0332,8,phd,"html, javascript, css, critical thinking","Experienced frontend developer with 8 years working with html, javascript, css",frontend_developer,1
+CAND_0333,9,phd,"go, critical thinking, php, api, aws, sql, time management, python","Experienced backend developer with 9 years working with go, critical thinking, php",backend_developer,1
+CAND_0334,0,high_school,"content marketing, digital marketing, email marketing, creativity","Experienced digital marketer with 0 years working with content marketing, digital marketing, email marketing",digital_marketer,1
+CAND_0335,3,associate,"project management, leadership, time management, creativity","Experienced project manager with 3 years working with project management, leadership, time management",project_manager,1
+CAND_0336,3,associate,"powerbi, statistics, tableau, time management, data visualization","Experienced data analyst with 3 years working with powerbi, statistics, tableau",data_analyst,0
+CAND_0337,4,bachelor,"critical thinking, teamwork, excel, leadership, data analysis","Experienced analyst with 4 years working with critical thinking, teamwork, excel",analyst,1
+CAND_0338,0,bachelor,"teamwork, leadership, monitoring, powershell, windows, linux","Experienced system administrator with 0 years working with teamwork, leadership, monitoring",system_administrator,1
+CAND_0339,2,phd,"ui/ux, communication, design","Experienced ui ux designer with 2 years working with ui/ux, communication, design",ui_ux_designer,1
+CAND_0340,2,high_school,"spark, leadership, statistics, communication, pytorch, scipy","Experienced data scientist with 2 years working with spark, leadership, statistics",data_scientist,0
+CAND_0341,8,high_school,"roadmap planning, leadership, technical skills","Experienced product manager with 8 years working with roadmap planning, leadership, technical skills",product_manager,0
+CAND_0342,8,bachelor,"spark, problem solving, deep learning, time management, creativity","Experienced data scientist with 8 years working with spark, problem solving, deep learning",data_scientist,0
+CAND_0343,3,associate,"problem solving, adaptability, devops","Experienced fullstack developer with 3 years working with problem solving, adaptability, devops",fullstack_developer,0
+CAND_0344,2,associate,"critical thinking, gitlab ci, azure, aws, linux, grafana, docker, creativity, ansible","Experienced devops engineer with 2 years working with critical thinking, gitlab ci, azure",devops_engineer,1
+CAND_0345,0,phd,"sql, problem solving, python, teamwork","Experienced data scientist with 0 years working with sql, problem solving, python",data_scientist,1
+CAND_0346,7,associate,problem solving,Experienced designer with 7 years working with problem solving,designer,0
+CAND_0347,0,master,"push notifications, leadership, flutter, firebase, react native, java","Experienced mobile developer with 0 years working with push notifications, leadership, flutter",mobile_developer,0
+CAND_0348,1,phd,"time management, digital marketing, creativity, critical thinking","Experienced digital marketer with 1 years working with time management, digital marketing, creativity",digital_marketer,1
+CAND_0349,6,phd,"critical thinking, aws, creativity","Experienced fullstack developer with 6 years working with critical thinking, aws, creativity",fullstack_developer,0
+CAND_0350,11,phd,"microservices, html, problem solving, sql, nodejs, css, docker, javascript, python, creativity","Experienced fullstack developer with 11 years working with microservices, html, problem solving",fullstack_developer,1
+CAND_0351,5,master,"pandas, powerbi, excel, tableau, communication, sql, data visualization, python","Experienced data analyst with 5 years working with pandas, powerbi, excel",data_analyst,1
+CAND_0352,8,associate,"critical thinking, communication, powerbi","Experienced business analyst with 8 years working with critical thinking, communication, powerbi",business_analyst,0
+CAND_0353,3,master,"powerbi, statistics, communication, r, reporting, time management, creativity","Experienced analyst with 3 years working with powerbi, statistics, communication",analyst,0
+CAND_0354,6,high_school,"critical thinking, mobile, push notifications, problem solving, kotlin, flutter, communication, swift","Experienced mobile developer with 6 years working with critical thinking, mobile, push notifications",mobile_developer,1
+CAND_0355,10,associate,"sem, leadership, digital marketing, conversion optimization, facebook ads","Experienced digital marketer with 10 years working with sem, leadership, digital marketing",digital_marketer,1
+CAND_0356,1,phd,"problem solving, sketch, prototyping","Experienced ui ux designer with 1 years working with problem solving, sketch, prototyping",ui_ux_designer,0
+CAND_0357,6,associate,"design, leadership, wireframing, user research, ui/ux","Experienced ui ux designer with 6 years working with design, leadership, wireframing",ui_ux_designer,1
+CAND_0358,1,high_school,"gitlab ci, leadership, ansible","Experienced devops engineer with 1 years working with gitlab ci, leadership, ansible",devops_engineer,0
+CAND_0359,6,associate,"problem solving, docker, ansible, linux","Experienced devops engineer with 6 years working with problem solving, docker, ansible",devops_engineer,1
+CAND_0360,5,bachelor,critical thinking,Experienced data scientist with 5 years working with critical thinking,data_scientist,0
+CAND_0361,1,associate,"color theory, problem solving, web design","Experienced graphic designer with 1 years working with color theory, problem solving, web design",graphic_designer,0
+CAND_0362,7,phd,"project management, adaptability, communication, agile, stakeholder management","Experienced project manager with 7 years working with project management, adaptability, communication",project_manager,1
+CAND_0363,3,master,"html, leadership, sql, nodejs, css, postgresql, javascript, python","Experienced fullstack developer with 3 years working with html, leadership, sql",fullstack_developer,1
+CAND_0364,3,bachelor,"microservices, teamwork, html, docker, sql, nodejs, css, postgresql, javascript, python","Experienced fullstack developer with 3 years working with microservices, teamwork, html",fullstack_developer,1
+CAND_0365,9,bachelor,"microservices, html, adaptability, sql, css, javascript","Experienced fullstack developer with 9 years working with microservices, html, adaptability",fullstack_developer,1
+CAND_0366,2,phd,"process modeling, excel, sql, python, creativity","Experienced business analyst with 2 years working with process modeling, excel, sql",business_analyst,1
+CAND_0367,1,phd,"vmware, networking, windows, creativity, linux","Experienced system administrator with 1 years working with vmware, networking, windows",system_administrator,1
+CAND_0368,2,high_school,"problem solving, design","Experienced designer with 2 years working with problem solving, design",designer,1
+CAND_0369,12,high_school,"critical thinking, teamwork, gitlab ci, adaptability, prometheus, linux, kubernetes, docker, ansible","Experienced devops engineer with 12 years working with critical thinking, teamwork, gitlab ci",devops_engineer,1
+CAND_0370,1,bachelor,"critical thinking, excel, leadership, statistics, tableau, communication, sql","Experienced data analyst with 1 years working with critical thinking, excel, leadership",data_analyst,1
+CAND_0371,11,associate,"technical skills, teamwork, problem solving, communication, sql, product management","Experienced product manager with 11 years working with technical skills, teamwork, problem solving",product_manager,1
+CAND_0372,5,phd,"wordpress, graphic design, leadership","Experienced content creator with 5 years working with wordpress, graphic design, leadership",content_creator,0
+CAND_0373,9,phd,"problem solving, docker, aws, linux","Experienced devops engineer with 9 years working with problem solving, docker, aws",devops_engineer,1
+CAND_0374,6,bachelor,"leadership, sql, programming, javascript, python, testing","Experienced developer with 6 years working with leadership, sql, programming",developer,1
+CAND_0375,0,associate,"teamwork, leadership, api, adaptability, sql, nodejs, java, python","Experienced backend developer with 0 years working with teamwork, leadership, api",backend_developer,1
+CAND_0376,5,bachelor,"design, branding, leadership, illustrator, color theory, adobe creative suite","Experienced graphic designer with 5 years working with design, branding, leadership",graphic_designer,1
+CAND_0377,2,bachelor,"critical thinking, kotlin, teamwork, react native","Experienced mobile developer with 2 years working with critical thinking, kotlin, teamwork",mobile_developer,0
+CAND_0378,7,high_school,"problem solving, bug tracking, communication, time management, manual testing, selenium","Experienced qa engineer with 7 years working with problem solving, bug tracking, communication",qa_engineer,0
+CAND_0379,8,bachelor,"ui/ux, teamwork, adaptability, design","Experienced ui ux designer with 8 years working with ui/ux, teamwork, adaptability",ui_ux_designer,1
+CAND_0380,1,bachelor,"technical skills, leadership, communication, agile, product management, creativity","Experienced product manager with 1 years working with technical skills, leadership, communication",product_manager,1
+CAND_0381,2,master,"machine learning, powerbi, excel, teamwork, leadership, sql, r, data visualization","Experienced data analyst with 2 years working with machine learning, powerbi, excel",data_analyst,1
+CAND_0382,6,master,"design, creativity, problem solving, communication, figma, sketch, ui/ux","Experienced ui ux designer with 6 years working with design, creativity, problem solving",ui_ux_designer,1
+CAND_0383,2,associate,"prototyping, design, html, leadership, adaptability, communication, figma, adobe creative suite, css, ui/ux","Experienced ui ux designer with 2 years working with prototyping, design, html",ui_ux_designer,1
+CAND_0384,6,associate,"powerbi, excel, statistics, sql, data analysis, creativity","Experienced analyst with 6 years working with powerbi, excel, statistics",analyst,1
+CAND_0385,3,master,"teamwork, gitlab ci, adaptability, monitoring, docker, creativity, linux","Experienced devops engineer with 3 years working with teamwork, gitlab ci, adaptability",devops_engineer,1
+CAND_0386,4,phd,"ui/ux, communication, design","Experienced ui ux designer with 4 years working with ui/ux, communication, design",ui_ux_designer,1
+CAND_0387,3,bachelor,"copywriting, problem solving, graphic design, seo, wordpress, social media","Experienced content creator with 3 years working with copywriting, problem solving, graphic design",content_creator,0
+CAND_0388,4,bachelor,"leadership, communication, c#, time management, programming, testing","Experienced software developer with 4 years working with leadership, communication, c#",software_developer,1
+CAND_0389,2,high_school,"critical thinking, problem solving, communication, agile, programming, javascript, java","Experienced developer with 2 years working with critical thinking, problem solving, communication",developer,1
+CAND_0390,8,phd,"time management, communication","Experienced content creator with 8 years working with time management, communication",content_creator,0
+CAND_0391,4,high_school,"teamwork, problem solving, communication, kubernetes, docker, linux","Experienced devops engineer with 4 years working with teamwork, problem solving, communication",devops_engineer,1
+CAND_0392,7,associate,"teamwork, branding, indesign, color theory, creativity","Experienced graphic designer with 7 years working with teamwork, branding, indesign",graphic_designer,0
+CAND_0393,3,phd,"critical thinking, powerbi, communication, r, time management","Experienced analyst with 3 years working with critical thinking, powerbi, communication",analyst,0
+CAND_0394,0,bachelor,"critical thinking, quality assurance, problem solving, bug tracking, ci/cd, api testing, adaptability, automation testing, selenium, testing","Experienced qa engineer with 0 years working with critical thinking, quality assurance, problem solving",qa_engineer,1
+CAND_0395,6,phd,"swift, creativity","Experienced mobile developer with 6 years working with swift, creativity",mobile_developer,0
+CAND_0396,10,phd,"go, critical thinking, api, communication, sql, time management, python","Experienced backend developer with 10 years working with go, critical thinking, api",backend_developer,1
+CAND_0397,1,phd,"active directory, leadership, monitoring, time management, powershell, creativity","Experienced system administrator with 1 years working with active directory, leadership, monitoring",system_administrator,0
+CAND_0398,6,master,"teamwork, gitlab ci, docker, time management, linux","Experienced devops engineer with 6 years working with teamwork, gitlab ci, docker",devops_engineer,1
+CAND_0399,3,high_school,"critical thinking, illustrator, photoshop, indesign","Experienced graphic designer with 3 years working with critical thinking, illustrator, photoshop",graphic_designer,0
+CAND_0400,11,master,"leadership, communication, deep learning, sql, python","Experienced data scientist with 11 years working with leadership, communication, deep learning",data_scientist,1
+CAND_0401,2,high_school,"project management, problem solving, jira, adaptability, communication, stakeholder management","Experienced project manager with 2 years working with project management, problem solving, jira",project_manager,1
+CAND_0402,3,master,"critical thinking, leadership, terraform, aws, prometheus, grafana, creativity, ansible","Experienced devops engineer with 3 years working with critical thinking, leadership, terraform",devops_engineer,0
+CAND_0403,4,high_school,"critical thinking, gitlab ci, problem solving, adaptability, aws, prometheus, kubernetes, docker, linux","Experienced devops engineer with 4 years working with critical thinking, gitlab ci, problem solving",devops_engineer,1
+CAND_0404,8,bachelor,"teamwork, illustrator, adobe creative suite, design","Experienced graphic designer with 8 years working with teamwork, illustrator, adobe creative suite",graphic_designer,1
+CAND_0405,5,master,"time management, problem solving, php, adaptability","Experienced web developer with 5 years working with time management, problem solving, php",web_developer,0
+CAND_0406,1,phd,"critical thinking, mobile, kotlin, flutter, google play, time management, firebase, java","Experienced mobile developer with 1 years working with critical thinking, mobile, kotlin",mobile_developer,1
+CAND_0407,8,master,"html, problem solving, javascript, css","Experienced web developer with 8 years working with html, problem solving, javascript",web_developer,1
+CAND_0408,0,associate,"quality assurance, leadership, communication, time management, testing","Experienced qa engineer with 0 years working with quality assurance, leadership, communication",qa_engineer,1
+CAND_0409,2,associate,"teamwork, leadership, api, sql, kubernetes, docker, java","Experienced backend developer with 2 years working with teamwork, leadership, api",backend_developer,1
+CAND_0410,5,associate,"teamwork, adaptability, azure, linux, docker, ansible","Experienced devops engineer with 5 years working with teamwork, adaptability, azure",devops_engineer,1
+CAND_0411,6,high_school,"app store, adaptability, react native, java, creativity","Experienced mobile developer with 6 years working with app store, adaptability, react native",mobile_developer,0
+CAND_0412,6,bachelor,"critical thinking, responsive design, adaptability","Experienced frontend developer with 6 years working with critical thinking, responsive design, adaptability",frontend_developer,0
+CAND_0413,8,master,"quality assurance, performance testing, bug tracking, adaptability, time management, testing","Experienced qa engineer with 8 years working with quality assurance, performance testing, bug tracking",qa_engineer,1
+CAND_0414,8,bachelor,"teamwork, html, vue, react, css, javascript, angular, typescript","Experienced frontend developer with 8 years working with teamwork, html, vue",frontend_developer,1
+CAND_0415,8,associate,"critical thinking, machine learning, pandas, sql, numpy, python","Experienced data scientist with 8 years working with critical thinking, machine learning, pandas",data_scientist,1
+CAND_0416,6,high_school,"time management, prototyping, design, critical thinking","Experienced designer with 6 years working with time management, prototyping, design",designer,1
+CAND_0417,12,associate,"leadership, aws, kubernetes, docker, time management, jenkins, linux","Experienced devops engineer with 12 years working with leadership, aws, kubernetes",devops_engineer,1
+CAND_0418,1,associate,"design, branding, web design, color theory, photoshop, adobe creative suite, creativity","Experienced graphic designer with 1 years working with design, branding, web design",graphic_designer,1
+CAND_0419,4,phd,"communication, powershell, networking, security","Experienced system administrator with 4 years working with communication, powershell, networking",system_administrator,0
+CAND_0420,1,master,"content marketing, digital marketing, communication, conversion optimization, time management","Experienced digital marketer with 1 years working with content marketing, digital marketing, communication",digital_marketer,1
+CAND_0421,4,associate,"scrum, critical thinking, teamwork, problem solving, jira, stakeholder management","Experienced project manager with 4 years working with scrum, critical thinking, teamwork",project_manager,0
+CAND_0422,4,master,"java, leadership, time management, teamwork","Experienced software developer with 4 years working with java, leadership, time management",software_developer,0
+CAND_0423,0,bachelor,"excel, problem solving, leadership, adaptability, sql","Experienced data analyst with 0 years working with excel, problem solving, leadership",data_analyst,1
+CAND_0424,3,high_school,"microservices, leadership, api, azure, sql, time management","Experienced backend developer with 3 years working with microservices, leadership, api",backend_developer,1
+CAND_0425,0,phd,"html, ui/ux, problem solving, design","Experienced designer with 0 years working with html, ui/ux, problem solving",designer,1
+CAND_0426,2,master,"quality assurance, adaptability, testing, creativity, security testing","Experienced qa engineer with 2 years working with quality assurance, adaptability, testing",qa_engineer,1
+CAND_0427,0,high_school,"teamwork, prototyping, adaptability, css","Experienced designer with 0 years working with teamwork, prototyping, adaptability",designer,0
+CAND_0428,1,high_school,"leadership, adaptability, communication, indesign","Experienced graphic designer with 1 years working with leadership, adaptability, communication",graphic_designer,0
+CAND_0429,7,bachelor,"leadership, adaptability, azure, docker, creativity, linux","Experienced devops engineer with 7 years working with leadership, adaptability, azure",devops_engineer,1
+CAND_0430,4,high_school,"mobile, push notifications, kotlin, adaptability, flutter, swift","Experienced mobile developer with 4 years working with mobile, push notifications, kotlin",mobile_developer,1
+CAND_0431,7,associate,"sem, email marketing, digital marketing, adaptability, seo, creativity","Experienced digital marketer with 7 years working with sem, email marketing, digital marketing",digital_marketer,1
+CAND_0432,1,bachelor,"critical thinking, responsive design, creativity, leadership, react, sass, angular, typescript","Experienced frontend developer with 1 years working with critical thinking, responsive design, creativity",frontend_developer,0
+CAND_0433,5,phd,"critical thinking, figma, communication, user research","Experienced ui ux designer with 5 years working with critical thinking, figma, communication",ui_ux_designer,0
+CAND_0434,5,associate,"machine learning, teamwork, excel, leadership, statistics, communication, sql, data visualization","Experienced data analyst with 5 years working with machine learning, teamwork, excel",data_analyst,1
+CAND_0435,0,bachelor,"time management, teamwork","Experienced designer with 0 years working with time management, teamwork",designer,0
+CAND_0436,3,high_school,"quality assurance, bug tracking, api testing, automation testing, creativity, testing","Experienced qa engineer with 3 years working with quality assurance, bug tracking, api testing",qa_engineer,1
+CAND_0437,1,bachelor,"critical thinking, problem solving, digital marketing, adaptability, conversion optimization, seo, analytics","Experienced digital marketer with 1 years working with critical thinking, problem solving, digital marketing",digital_marketer,1
+CAND_0438,2,phd,"teamwork, leadership, c#, git, testing","Experienced software developer with 2 years working with teamwork, leadership, c#",software_developer,0
+CAND_0439,10,associate,"technical skills, problem solving, adaptability, communication, agile, product management, a/b testing","Experienced product manager with 10 years working with technical skills, problem solving, adaptability",product_manager,1
+CAND_0440,7,master,"project management, jira, leadership, problem solving, communication, agile, time management, pmp, confluence","Experienced project manager with 7 years working with project management, jira, leadership",project_manager,1
+CAND_0441,1,high_school,"critical thinking, mobile, communication, java, creativity","Experienced mobile developer with 1 years working with critical thinking, mobile, communication",mobile_developer,1
+CAND_0442,0,associate,"teamwork, figma, leadership, design","Experienced designer with 0 years working with teamwork, figma, leadership",designer,1
+CAND_0443,1,phd,"teamwork, excel, statistics, adaptability, sql, time management","Experienced data analyst with 1 years working with teamwork, excel, statistics",data_analyst,1
+CAND_0444,6,high_school,"spark, adaptability, deep learning, sql, python","Experienced data scientist with 6 years working with spark, adaptability, deep learning",data_scientist,1
+CAND_0445,1,bachelor,"sem, problem solving, adaptability, facebook ads, social media, creativity","Experienced digital marketer with 1 years working with sem, problem solving, adaptability",digital_marketer,0
+CAND_0446,0,high_school,"programming, agile, adaptability, teamwork","Experienced developer with 0 years working with programming, agile, adaptability",developer,1
+CAND_0447,9,high_school,"leadership, digital marketing, communication, seo, analytics","Experienced digital marketer with 9 years working with leadership, digital marketing, communication",digital_marketer,1
+CAND_0448,7,master,"c#, c++, agile, git, java, creativity","Experienced software developer with 7 years working with c#, c++, agile",software_developer,0
+CAND_0449,7,associate,"critical thinking, design, creativity, problem solving, wireframing, sketch, ui/ux","Experienced ui ux designer with 7 years working with critical thinking, design, creativity",ui_ux_designer,1
+CAND_0450,8,high_school,"performance testing, creativity, bug tracking, communication, time management, manual testing, selenium","Experienced qa engineer with 8 years working with performance testing, creativity, bug tracking",qa_engineer,0
+CAND_0451,9,bachelor,"design, branding, leadership, color theory, photoshop, adobe creative suite, typography","Experienced graphic designer with 9 years working with design, branding, leadership",graphic_designer,1
+CAND_0452,8,master,"problem solving, leadership","Experienced digital marketer with 8 years working with problem solving, leadership",digital_marketer,0
+CAND_0453,7,high_school,"critical thinking, prototyping, design, leadership, adaptability, user research, adobe creative suite, ui/ux","Experienced ui ux designer with 7 years working with critical thinking, prototyping, design",ui_ux_designer,1
+CAND_0454,1,associate,"project management, leadership, time management, communication","Experienced project manager with 1 years working with project management, leadership, time management",project_manager,1
+CAND_0455,2,phd,"teamwork, ci/cd, c++, time management, programming, java","Experienced software developer with 2 years working with teamwork, ci/cd, c++",software_developer,1
+CAND_0456,1,master,"go, adaptability, creativity, docker","Experienced backend developer with 1 years working with go, adaptability, creativity",backend_developer,0
+CAND_0457,1,master,"mobile, problem solving, leadership, flutter, communication, google play, java, swift","Experienced mobile developer with 1 years working with mobile, problem solving, leadership",mobile_developer,1
+CAND_0458,12,high_school,"critical thinking, technical skills, communication, product management, a/b testing","Experienced product manager with 12 years working with critical thinking, technical skills, communication",product_manager,1
+CAND_0459,4,master,"time management, ui/ux, communication, design","Experienced ui ux designer with 4 years working with time management, ui/ux, communication",ui_ux_designer,1
+CAND_0460,2,master,"content writing, problem solving, communication, time management, social media","Experienced content creator with 2 years working with content writing, problem solving, communication",content_creator,1
+CAND_0461,0,associate,"problem solving, leadership, adaptability, powershell, networking, windows, linux","Experienced system administrator with 0 years working with problem solving, leadership, adaptability",system_administrator,1
+CAND_0462,0,high_school,"html, leadership, sql, css, postgresql, javascript","Experienced fullstack developer with 0 years working with html, leadership, sql",fullstack_developer,1
+CAND_0463,6,phd,"leadership, a/b testing, teamwork","Experienced product manager with 6 years working with leadership, a/b testing, teamwork",product_manager,0
+CAND_0464,10,master,"microservices, leadership, nodejs, devops, creativity","Experienced fullstack developer with 10 years working with microservices, leadership, nodejs",fullstack_developer,0
+CAND_0465,9,bachelor,"webpack, responsive design, teamwork, html, sass, css, javascript, angular","Experienced frontend developer with 9 years working with webpack, responsive design, teamwork",frontend_developer,1
+CAND_0466,6,master,"time management, leadership, statistics, powerbi","Experienced data analyst with 6 years working with time management, leadership, statistics",data_analyst,0
+CAND_0467,1,phd,"leadership, communication, c#, git, javascript","Experienced software developer with 1 years working with leadership, communication, c#",software_developer,0
+CAND_0468,10,high_school,"teamwork, indesign, illustrator, color theory, communication, time management","Experienced graphic designer with 10 years working with teamwork, indesign, illustrator",graphic_designer,0
+CAND_0469,11,associate,"adaptability, terraform, azure, communication, monitoring, docker, time management, linux","Experienced devops engineer with 11 years working with adaptability, terraform, azure",devops_engineer,1
+CAND_0470,0,master,"pytorch, communication, teamwork","Experienced data scientist with 0 years working with pytorch, communication, teamwork",data_scientist,0
+CAND_0471,9,associate,"project management, scrum, adaptability, stakeholder management, confluence","Experienced project manager with 9 years working with project management, scrum, adaptability",project_manager,1
+CAND_0472,1,master,"agile, time management, python","Experienced developer with 1 years working with agile, time management, python",developer,0
+CAND_0473,6,associate,"adaptability, creativity","Experienced developer with 6 years working with adaptability, creativity",developer,0
+CAND_0474,0,phd,"powerbi, excel, problem solving, statistics, tableau, reporting, data analysis","Experienced analyst with 0 years working with powerbi, excel, problem solving",analyst,1
+CAND_0475,2,bachelor,"copywriting, social media, seo, time management","Experienced content creator with 2 years working with copywriting, social media, seo",content_creator,0
+CAND_0476,0,associate,"leadership, process modeling, r, teamwork","Experienced business analyst with 0 years working with leadership, process modeling, r",business_analyst,0
+CAND_0477,1,phd,"critical thinking, pandas, excel, statistics, tableau, sql","Experienced data analyst with 1 years working with critical thinking, pandas, excel",data_analyst,1
+CAND_0478,5,master,"php, html, problem solving, nodejs, css, javascript, angular, typescript","Experienced web developer with 5 years working with php, html, problem solving",web_developer,1
+CAND_0479,1,master,"jenkins, creativity","Experienced devops engineer with 1 years working with jenkins, creativity",devops_engineer,0
+CAND_0480,1,associate,"critical thinking, design, indesign, problem solving, color theory, photoshop, adobe creative suite, print design, creativity","Experienced graphic designer with 1 years working with critical thinking, design, indesign",graphic_designer,1
+CAND_0481,1,high_school,"manual testing, bug tracking, leadership, selenium","Experienced qa engineer with 1 years working with manual testing, bug tracking, leadership",qa_engineer,0
+CAND_0482,1,associate,"time management, communication, prometheus, ansible","Experienced devops engineer with 1 years working with time management, communication, prometheus",devops_engineer,0
+CAND_0483,4,master,"problem solving, leadership, active directory, creativity","Experienced system administrator with 4 years working with problem solving, leadership, active directory",system_administrator,0
+CAND_0484,8,high_school,"webpack, php, leadership, adaptability, nodejs, postgresql, time management","Experienced web developer with 8 years working with webpack, php, leadership",web_developer,0
+CAND_0485,9,associate,"adaptability, mobile, creativity","Experienced mobile developer with 9 years working with adaptability, mobile, creativity",mobile_developer,1
+CAND_0486,0,associate,"webpack, html, leadership, react, sass, css, time management, javascript, angular, creativity","Experienced frontend developer with 0 years working with webpack, html, leadership",frontend_developer,1
+CAND_0487,2,high_school,"teamwork, communication, python, creativity, testing","Experienced developer with 2 years working with teamwork, communication, python",developer,0
+CAND_0488,5,high_school,"critical thinking, technical skills, teamwork, communication, sql, product management","Experienced product manager with 5 years working with critical thinking, technical skills, teamwork",product_manager,1
+CAND_0489,0,phd,"leadership, communication, figma, adobe creative suite, sketch","Experienced ui ux designer with 0 years working with leadership, communication, figma",ui_ux_designer,0
+CAND_0490,10,master,"sql, leadership, problem solving","Experienced analyst with 10 years working with sql, leadership, problem solving",analyst,0
+CAND_0491,0,associate,"design, illustrator, photoshop, adobe creative suite, time management, print design","Experienced graphic designer with 0 years working with design, illustrator, photoshop",graphic_designer,1
+CAND_0492,7,high_school,"sketch, figma, adaptability, user research","Experienced ui ux designer with 7 years working with sketch, figma, adaptability",ui_ux_designer,0
+CAND_0493,0,bachelor,"teamwork, problem solving, sql, programming, javascript, java, creativity","Experienced developer with 0 years working with teamwork, problem solving, sql",developer,1
+CAND_0494,0,high_school,"critical thinking, design, leadership, color theory, photoshop, adobe creative suite, time management","Experienced graphic designer with 0 years working with critical thinking, design, leadership",graphic_designer,1
+CAND_0495,5,high_school,"critical thinking, technical skills, wireframing, communication, user research, agile, product management","Experienced product manager with 5 years working with critical thinking, technical skills, wireframing",product_manager,1
+CAND_0496,2,master,"prototyping, design, leadership, communication, css, creativity","Experienced designer with 2 years working with prototyping, design, leadership",designer,1
+CAND_0497,10,associate,"html, adaptability, nodejs, mongodb, css, javascript","Experienced web developer with 10 years working with html, adaptability, nodejs",web_developer,1
+CAND_0498,0,bachelor,adaptability,Experienced qa engineer with 0 years working with adaptability,qa_engineer,0
+CAND_0499,10,associate,"content marketing, sem, email marketing, google ads, digital marketing, time management, creativity","Experienced digital marketer with 10 years working with content marketing, sem, email marketing",digital_marketer,1
+CAND_0500,0,associate,"webpack, leadership, vue, communication, nodejs, postgresql, angular","Experienced web developer with 0 years working with webpack, leadership, vue",web_developer,0
+CAND_0501,11,master,"problem solving, leadership, adaptability","Experienced devops engineer with 11 years working with problem solving, leadership, adaptability",devops_engineer,0
+CAND_0502,7,associate,"leadership, adaptability, agile, java, creativity","Experienced developer with 7 years working with leadership, adaptability, agile",developer,0
+CAND_0503,9,phd,"html, react, communication, sql, mongodb, css, postgresql, javascript","Experienced fullstack developer with 9 years working with html, react, communication",fullstack_developer,1
+CAND_0504,8,associate,critical thinking,Experienced software developer with 8 years working with critical thinking,software_developer,0
+CAND_0505,1,phd,"critical thinking, content writing, teamwork, copywriting, leadership, communication, seo, wordpress, analytics, social media","Experienced content creator with 1 years working with critical thinking, content writing, teamwork",content_creator,1
+CAND_0506,2,master,"machine learning, pandas, teamwork, excel, statistics, communication, sql, r","Experienced data analyst with 2 years working with machine learning, pandas, teamwork",data_analyst,1
+CAND_0507,0,bachelor,"prototyping, adaptability, design","Experienced designer with 0 years working with prototyping, adaptability, design",designer,1
+CAND_0508,5,associate,"teamwork, leadership, docker, creativity, linux","Experienced devops engineer with 5 years working with teamwork, leadership, docker",devops_engineer,1
+CAND_0509,4,associate,"c#, teamwork, creativity","Experienced software developer with 4 years working with c#, teamwork, creativity",software_developer,0
+CAND_0510,1,bachelor,"critical thinking, responsive design, html, leadership, css, javascript, angular","Experienced frontend developer with 1 years working with critical thinking, responsive design, html",frontend_developer,1
+CAND_0511,11,bachelor,"critical thinking, html, communication, sql, nodejs, mongodb, css, postgresql, devops, javascript","Experienced fullstack developer with 11 years working with critical thinking, html, communication",fullstack_developer,1
+CAND_0512,7,associate,"microservices, php, api, sql, java, python, creativity","Experienced backend developer with 7 years working with microservices, php, api",backend_developer,1
+CAND_0513,6,phd,"bash, active directory, problem solving, communication, linux, vmware, windows, creativity, powershell","Experienced system administrator with 6 years working with bash, active directory, problem solving",system_administrator,1
+CAND_0514,12,associate,"teamwork, microservices, devops, creativity","Experienced fullstack developer with 12 years working with teamwork, microservices, devops",fullstack_developer,0
+CAND_0515,0,high_school,"leadership, communication, user research, agile, product management, analytics, creativity","Experienced product manager with 0 years working with leadership, communication, user research",product_manager,1
+CAND_0516,8,high_school,"quality assurance, performance testing, problem solving, bug tracking, adaptability, manual testing, selenium, testing","Experienced qa engineer with 8 years working with quality assurance, performance testing, problem solving",qa_engineer,1
+CAND_0517,8,master,"sql, adaptability, python, time management","Experienced data scientist with 8 years working with sql, adaptability, python",data_scientist,1
+CAND_0518,9,bachelor,"critical thinking, teamwork, creativity, user research","Experienced ui ux designer with 9 years working with critical thinking, teamwork, creativity",ui_ux_designer,0
+CAND_0519,5,high_school,creativity,Experienced product manager with 5 years working with creativity,product_manager,0
+CAND_0520,6,associate,"critical thinking, tensorflow, statistics, adaptability, deep learning, sql, python","Experienced data scientist with 6 years working with critical thinking, tensorflow, statistics",data_scientist,1
+CAND_0521,6,phd,"critical thinking, html, sql, devops, css, time management, javascript","Experienced fullstack developer with 6 years working with critical thinking, html, sql",fullstack_developer,1
+CAND_0522,7,bachelor,"teamwork, leadership, communication","Experienced fullstack developer with 7 years working with teamwork, leadership, communication",fullstack_developer,0
+CAND_0523,0,high_school,"excel, tableau, adaptability, sql, creativity","Experienced business analyst with 0 years working with excel, tableau, adaptability",business_analyst,1
+CAND_0524,5,associate,"ci/cd, adaptability, c#, c++, git, time management, java, creativity","Experienced software developer with 5 years working with ci/cd, adaptability, c#",software_developer,0
+CAND_0525,0,phd,"html, time management, teamwork","Experienced ui ux designer with 0 years working with html, time management, teamwork",ui_ux_designer,0
+CAND_0526,6,associate,"webpack, php, html, vue, adaptability, css, postgresql, javascript","Experienced web developer with 6 years working with webpack, php, html",web_developer,1
+CAND_0527,0,phd,"sem, teamwork, problem solving, google ads, time management, analytics","Experienced digital marketer with 0 years working with sem, teamwork, problem solving",digital_marketer,0
+CAND_0528,5,bachelor,"communication, docker, aws, linux","Experienced devops engineer with 5 years working with communication, docker, aws",devops_engineer,1
+CAND_0529,2,phd,"design, problem solving, web design, adobe creative suite, typography","Experienced graphic designer with 2 years working with design, problem solving, web design",graphic_designer,1
+CAND_0530,11,high_school,"critical thinking, creativity, problem solving, vue, nodejs, mongodb, angular, typescript","Experienced web developer with 11 years working with critical thinking, creativity, problem solving",web_developer,0
+CAND_0531,1,bachelor,"time management, tableau, reporting, powerbi","Experienced analyst with 1 years working with time management, tableau, reporting",analyst,0
+CAND_0532,5,master,"problem solving, adaptability","Experienced system administrator with 5 years working with problem solving, adaptability",system_administrator,0
+CAND_0533,2,bachelor,"html, vue, adaptability, react, css, javascript, angular","Experienced web developer with 2 years working with html, vue, adaptability",web_developer,1
+CAND_0534,8,high_school,"teamwork, communication, figma, css","Experienced ui ux designer with 8 years working with teamwork, communication, figma",ui_ux_designer,0
+CAND_0535,6,high_school,"pandas, tensorflow, leadership, statistics, creativity","Experienced data scientist with 6 years working with pandas, tensorflow, leadership",data_scientist,0
+CAND_0536,1,phd,"quality assurance, performance testing, problem solving, leadership, api testing, manual testing, testing","Experienced qa engineer with 1 years working with quality assurance, performance testing, problem solving",qa_engineer,1
+CAND_0537,2,high_school,"project management, scrum, teamwork, jira, leadership","Experienced project manager with 2 years working with project management, scrum, teamwork",project_manager,1
+CAND_0538,0,master,"design, indesign, leadership, illustrator, adobe creative suite, print design, creativity","Experienced graphic designer with 0 years working with design, indesign, leadership",graphic_designer,1
+CAND_0539,0,bachelor,"machine learning, pandas, excel, statistics, sql, time management","Experienced data analyst with 0 years working with machine learning, pandas, excel",data_analyst,1
+CAND_0540,6,high_school,"critical thinking, technical skills, teamwork, problem solving, communication, product management, a/b testing, analytics","Experienced product manager with 6 years working with critical thinking, technical skills, teamwork",product_manager,1
+CAND_0541,7,phd,"kotlin, mobile, communication","Experienced mobile developer with 7 years working with kotlin, mobile, communication",mobile_developer,1
+CAND_0542,1,associate,"leadership, communication, creativity","Experienced system administrator with 1 years working with leadership, communication, creativity",system_administrator,0
+CAND_0543,6,high_school,"bash, hyper-v, security, vmware, powershell, windows, creativity, linux","Experienced system administrator with 6 years working with bash, hyper-v, security",system_administrator,1
+CAND_0544,0,bachelor,"design, indesign, leadership, illustrator, web design, color theory, photoshop, adobe creative suite, time management","Experienced graphic designer with 0 years working with design, indesign, leadership",graphic_designer,1
+CAND_0545,5,bachelor,"time management, facebook ads, email marketing, creativity","Experienced digital marketer with 5 years working with time management, facebook ads, email marketing",digital_marketer,0
+CAND_0546,1,master,"critical thinking, adaptability, active directory, monitoring","Experienced system administrator with 1 years working with critical thinking, adaptability, active directory",system_administrator,0
+CAND_0547,9,associate,"problem solving, data analysis, excel","Experienced analyst with 9 years working with problem solving, data analysis, excel",analyst,1
+CAND_0548,1,phd,"quality assurance, problem solving, bug tracking, leadership, time management, manual testing, selenium, testing","Experienced qa engineer with 1 years working with quality assurance, problem solving, bug tracking",qa_engineer,1
+CAND_0549,2,associate,"project management, risk management, scrum, critical thinking, communication, time management","Experienced project manager with 2 years working with project management, risk management, scrum",project_manager,1
+CAND_0550,2,phd,"critical thinking, leadership, figma, design","Experienced designer with 2 years working with critical thinking, leadership, figma",designer,1
+CAND_0551,0,high_school,"scrum, critical thinking, stakeholder management, pmp, creativity","Experienced project manager with 0 years working with scrum, critical thinking, stakeholder management",project_manager,0
+CAND_0552,2,high_school,"teamwork, vue, react, communication, figma","Experienced frontend developer with 2 years working with teamwork, vue, react",frontend_developer,0
+CAND_0553,9,master,"critical thinking, prototyping, design, wireframing, figma, adobe creative suite, css, ui/ux","Experienced ui ux designer with 9 years working with critical thinking, prototyping, design",ui_ux_designer,1
+CAND_0554,2,phd,"teamwork, photoshop, creativity, indesign","Experienced graphic designer with 2 years working with teamwork, photoshop, creativity",graphic_designer,0
+CAND_0555,10,high_school,"critical thinking, kubernetes, terraform, creativity","Experienced devops engineer with 10 years working with critical thinking, kubernetes, terraform",devops_engineer,0
+CAND_0556,1,associate,"adaptability, creativity","Experienced mobile developer with 1 years working with adaptability, creativity",mobile_developer,0
+CAND_0557,2,phd,"requirements analysis, teamwork, excel, problem solving, tableau, sql, agile, business intelligence, r, creativity","Experienced business analyst with 2 years working with requirements analysis, teamwork, excel",business_analyst,1
+CAND_0558,1,bachelor,"sql, java, critical thinking","Experienced developer with 1 years working with sql, java, critical thinking",developer,0
+CAND_0559,7,high_school,"leadership, teamwork","Experienced business analyst with 7 years working with leadership, teamwork",business_analyst,0
+CAND_0560,3,bachelor,"leadership, vue, php, angular","Experienced web developer with 3 years working with leadership, vue, php",web_developer,0
+CAND_0561,11,high_school,"project management, stakeholder management, communication","Experienced project manager with 11 years working with project management, stakeholder management, communication",project_manager,1
+CAND_0562,0,associate,"c#, nodejs, communication","Experienced backend developer with 0 years working with c#, nodejs, communication",backend_developer,0
+CAND_0563,0,phd,"responsive design, html, leadership, react, css, javascript","Experienced frontend developer with 0 years working with responsive design, html, leadership",frontend_developer,1
+CAND_0564,11,phd,"c#, leadership, javascript, creativity","Experienced software developer with 11 years working with c#, leadership, javascript",software_developer,0
+CAND_0565,2,associate,"quality assurance, adaptability, teamwork, testing","Experienced qa engineer with 2 years working with quality assurance, adaptability, teamwork",qa_engineer,1
+CAND_0566,7,associate,"teamwork, ci/cd, python, communication","Experienced software developer with 7 years working with teamwork, ci/cd, python",software_developer,0
+CAND_0567,2,bachelor,"critical thinking, adaptability, communication, vmware, windows, linux","Experienced system administrator with 2 years working with critical thinking, adaptability, communication",system_administrator,1
+CAND_0568,0,master,critical thinking,Experienced qa engineer with 0 years working with critical thinking,qa_engineer,0
+CAND_0569,9,master,"hadoop, machine learning, adaptability","Experienced data scientist with 9 years working with hadoop, machine learning, adaptability",data_scientist,0
+CAND_0570,1,associate,"pandas, machine learning, teamwork, excel, statistics, tableau, sql, creativity","Experienced data analyst with 1 years working with pandas, machine learning, teamwork",data_analyst,1
+CAND_0571,2,high_school,"html, adaptability, react, css, javascript, creativity","Experienced web developer with 2 years working with html, adaptability, react",web_developer,1
+CAND_0572,11,associate,"pytorch, hadoop, critical thinking","Experienced data scientist with 11 years working with pytorch, hadoop, critical thinking",data_scientist,0
+CAND_0573,8,high_school,"php, html, vue, css, time management, javascript, angular","Experienced web developer with 8 years working with php, html, vue",web_developer,1
+CAND_0574,10,master,"time management, leadership, webpack, sass","Experienced web developer with 10 years working with time management, leadership, webpack",web_developer,0
+CAND_0575,3,phd,"aws, communication, grafana, kubernetes, docker, jenkins, linux","Experienced devops engineer with 3 years working with aws, communication, grafana",devops_engineer,1
+CAND_0576,6,bachelor,"html, leadership, vue, problem solving, mongodb, css, javascript, angular, creativity","Experienced web developer with 6 years working with html, leadership, vue",web_developer,1
+CAND_0577,0,bachelor,"php, problem solving, leadership, api, sql, c#, python, creativity","Experienced backend developer with 0 years working with php, problem solving, leadership",backend_developer,1
+CAND_0578,5,associate,"sql, problem solving, api, aws","Experienced backend developer with 5 years working with sql, problem solving, api",backend_developer,1
+CAND_0579,3,associate,"problem solving, statistics, pandas, deep learning","Experienced data scientist with 3 years working with problem solving, statistics, pandas",data_scientist,0
+CAND_0580,0,associate,"design, teamwork, problem solving, illustrator, web design, adobe creative suite, time management","Experienced graphic designer with 0 years working with design, teamwork, problem solving",graphic_designer,1
+CAND_0581,0,phd,"time management, ui/ux, teamwork, design","Experienced designer with 0 years working with time management, ui/ux, teamwork",designer,1
+CAND_0582,3,master,"webpack, problem solving, vue, react, angular, creativity","Experienced frontend developer with 3 years working with webpack, problem solving, vue",frontend_developer,0
+CAND_0583,3,associate,"prototyping, html, problem solving, adaptability, adobe creative suite, sketch, creativity","Experienced ui ux designer with 3 years working with prototyping, html, problem solving",ui_ux_designer,0
+CAND_0584,3,associate,"product management, a/b testing, adaptability, communication","Experienced product manager with 3 years working with product management, a/b testing, adaptability",product_manager,1
+CAND_0585,6,master,"problem solving, leadership, adaptability, docker, linux","Experienced devops engineer with 6 years working with problem solving, leadership, adaptability",devops_engineer,1
+CAND_0586,1,bachelor,"go, critical thinking, leadership, api, aws, sql, creativity","Experienced backend developer with 1 years working with go, critical thinking, leadership",backend_developer,1
+CAND_0587,10,high_school,"html, problem solving, sql, mongodb, css, time management, javascript","Experienced fullstack developer with 10 years working with html, problem solving, sql",fullstack_developer,1
+CAND_0588,2,high_school,"critical thinking, html, problem solving, leadership, sass, css, postgresql, javascript","Experienced web developer with 2 years working with critical thinking, html, problem solving",web_developer,1
+CAND_0589,1,high_school,"security, windows, creativity, linux","Experienced system administrator with 1 years working with security, windows, creativity",system_administrator,1
+CAND_0590,0,bachelor,"php, leadership, api, aws, sql, c#, time management, python, creativity","Experienced backend developer with 0 years working with php, leadership, api",backend_developer,1
+CAND_0591,0,master,"critical thinking, teamwork, user research, figma, adobe creative suite, css, sketch","Experienced ui ux designer with 0 years working with critical thinking, teamwork, user research",ui_ux_designer,0
+CAND_0592,9,phd,"creativity, html, sass, nodejs, css, javascript, typescript","Experienced web developer with 9 years working with creativity, html, sass",web_developer,1
+CAND_0593,0,master,"seo, leadership, social media, communication","Experienced content creator with 0 years working with seo, leadership, social media",content_creator,0
+CAND_0594,1,phd,"teamwork, html, leadership, vue, sass, css, time management, javascript, angular","Experienced frontend developer with 1 years working with teamwork, html, leadership",frontend_developer,1
+CAND_0595,3,high_school,"time management, teamwork, aws, ansible","Experienced devops engineer with 3 years working with time management, teamwork, aws",devops_engineer,0
+CAND_0596,1,phd,"sem, problem solving, leadership, google ads, digital marketing, time management, social media","Experienced digital marketer with 1 years working with sem, problem solving, leadership",digital_marketer,1
+CAND_0597,9,master,"copywriting, content strategy, social media, time management","Experienced content creator with 9 years working with copywriting, content strategy, social media",content_creator,0
+CAND_0598,8,phd,"adaptability, communication, agile, git, programming","Experienced developer with 8 years working with adaptability, communication, agile",developer,1
+CAND_0599,8,phd,"roadmap planning, technical skills, agile, a/b testing, creativity","Experienced product manager with 8 years working with roadmap planning, technical skills, agile",product_manager,0
+CAND_0600,7,phd,"photoshop, teamwork, indesign","Experienced graphic designer with 7 years working with photoshop, teamwork, indesign",graphic_designer,0
+CAND_0601,4,phd,"critical thinking, responsive design, teamwork, html, vue, css, javascript, angular, typescript","Experienced frontend developer with 4 years working with critical thinking, responsive design, teamwork",frontend_developer,1
+CAND_0602,1,phd,"design, problem solving, web design, photoshop, adobe creative suite, print design","Experienced graphic designer with 1 years working with design, problem solving, web design",graphic_designer,1
+CAND_0603,7,phd,"critical thinking, leadership","Experienced developer with 7 years working with critical thinking, leadership",developer,0
+CAND_0604,5,high_school,"powershell, windows, creativity, linux","Experienced system administrator with 5 years working with powershell, windows, creativity",system_administrator,1
+CAND_0605,3,master,"time management, analytics, graphic design","Experienced content creator with 3 years working with time management, analytics, graphic design",content_creator,0
+CAND_0606,0,bachelor,"critical thinking, gitlab ci, communication, docker, jenkins, linux","Experienced devops engineer with 0 years working with critical thinking, gitlab ci, communication",devops_engineer,1
+CAND_0607,1,master,"content writing, leadership, communication, graphic design, time management","Experienced content creator with 1 years working with content writing, leadership, communication",content_creator,1
+CAND_0608,3,bachelor,"go, leadership, api, azure, sql, nodejs","Experienced backend developer with 3 years working with go, leadership, api",backend_developer,1
+CAND_0609,0,master,"html, communication, figma, css, time management, javascript, creativity","Experienced frontend developer with 0 years working with html, communication, figma",frontend_developer,1
+CAND_0610,4,bachelor,"excel, leadership, communication, sql, data analysis","Experienced analyst with 4 years working with excel, leadership, communication",analyst,1
+CAND_0611,7,associate,"critical thinking, excel, problem solving, sql, creativity","Experienced data analyst with 7 years working with critical thinking, excel, problem solving",data_analyst,1
+CAND_0612,1,master,"html, problem solving, adaptability, figma, css, javascript, creativity","Experienced frontend developer with 1 years working with html, problem solving, adaptability",frontend_developer,1
+CAND_0613,6,phd,"teamwork, hadoop, statistics, leadership, scipy","Experienced data scientist with 6 years working with teamwork, hadoop, statistics",data_scientist,0
+CAND_0614,6,associate,"html, adaptability, communication, css, javascript, creativity","Experienced web developer with 6 years working with html, adaptability, communication",web_developer,1
+CAND_0615,9,bachelor,"critical thinking, teamwork, digital marketing, adaptability, conversion optimization","Experienced digital marketer with 9 years working with critical thinking, teamwork, digital marketing",digital_marketer,1
+CAND_0616,1,phd,"content writing, problem solving, leadership, communication, video editing, time management","Experienced content creator with 1 years working with content writing, problem solving, leadership",content_creator,1
+CAND_0617,6,phd,"teamwork, leadership, communication","Experienced developer with 6 years working with teamwork, leadership, communication",developer,0
+CAND_0618,4,high_school,"prototyping, adobe creative suite, design, creativity","Experienced designer with 4 years working with prototyping, adobe creative suite, design",designer,1
+CAND_0619,5,high_school,"process modeling, powerbi, excel, communication, sql, agile","Experienced business analyst with 5 years working with process modeling, powerbi, excel",business_analyst,1
+CAND_0620,1,phd,"content marketing, leadership, digital marketing, conversion optimization, facebook ads","Experienced digital marketer with 1 years working with content marketing, leadership, digital marketing",digital_marketer,1
+CAND_0621,9,associate,"project management, scrum, leadership, adaptability, communication, time management, pmp","Experienced project manager with 9 years working with project management, scrum, leadership",project_manager,1
+CAND_0622,0,phd,"communication, adaptability, css, design","Experienced designer with 0 years working with communication, adaptability, css",designer,1
+CAND_0623,0,phd,"critical thinking, prototyping, design, leadership, adaptability, css","Experienced designer with 0 years working with critical thinking, prototyping, design",designer,1
+CAND_0624,5,bachelor,"leadership, digital marketing, communication, conversion optimization, time management, social media","Experienced digital marketer with 5 years working with leadership, digital marketing, communication",digital_marketer,1
+CAND_0625,0,associate,"web design, communication","Experienced graphic designer with 0 years working with web design, communication",graphic_designer,0
+CAND_0626,9,high_school,"critical thinking, design, creativity, communication, ui/ux","Experienced ui ux designer with 9 years working with critical thinking, design, creativity",ui_ux_designer,1
+CAND_0627,7,associate,"teamwork, leadership, programming, javascript, python, creativity","Experienced software developer with 7 years working with teamwork, leadership, programming",software_developer,1
+CAND_0628,7,high_school,"active directory, problem solving, security, adaptability, vmware, powershell, networking, windows, linux","Experienced system administrator with 7 years working with active directory, problem solving, security",system_administrator,1
+CAND_0629,5,master,"programming, time management, python","Experienced software developer with 5 years working with programming, time management, python",software_developer,1
+CAND_0630,7,phd,"html, vue, css, javascript, creativity","Experienced web developer with 7 years working with html, vue, css",web_developer,1
+CAND_0631,4,phd,"teamwork, bash, adaptability, creativity","Experienced system administrator with 4 years working with teamwork, bash, adaptability",system_administrator,0
+CAND_0632,4,master,"risk management, teamwork, problem solving, confluence, creativity","Experienced project manager with 4 years working with risk management, teamwork, problem solving",project_manager,0
+CAND_0633,11,phd,"teamwork, agile, c#, programming, javascript, java","Experienced software developer with 11 years working with teamwork, agile, c#",software_developer,1
+CAND_0634,7,bachelor,"critical thinking, tensorflow, adaptability, deep learning, numpy, creativity","Experienced data scientist with 7 years working with critical thinking, tensorflow, adaptability",data_scientist,0
+CAND_0635,9,associate,"html, problem solving, adaptability, sql, css, postgresql, devops, javascript","Experienced fullstack developer with 9 years working with html, problem solving, adaptability",fullstack_developer,1
+CAND_0636,3,associate,"programming, git, communication, creativity","Experienced software developer with 3 years working with programming, git, communication",software_developer,1
+CAND_0637,1,bachelor,"leadership, analytics, video editing","Experienced content creator with 1 years working with leadership, analytics, video editing",content_creator,0
+CAND_0638,3,associate,"critical thinking, vue, react","Experienced frontend developer with 3 years working with critical thinking, vue, react",frontend_developer,0
+CAND_0639,1,bachelor,"indesign, illustrator, color theory, photoshop, creativity","Experienced graphic designer with 1 years working with indesign, illustrator, color theory",graphic_designer,0
+CAND_0640,1,master,"html, adaptability, react, sass, nodejs, css, javascript","Experienced web developer with 1 years working with html, adaptability, react",web_developer,1
+CAND_0641,8,master,"requirements analysis, powerbi, teamwork, tableau, adaptability, time management","Experienced business analyst with 8 years working with requirements analysis, powerbi, teamwork",business_analyst,0
+CAND_0642,4,phd,"adaptability, python, communication, creativity","Experienced developer with 4 years working with adaptability, python, communication",developer,0
+CAND_0643,1,phd,"adaptability, grafana, azure, aws","Experienced devops engineer with 1 years working with adaptability, grafana, azure",devops_engineer,0
+CAND_0644,5,associate,"time management, react","Experienced frontend developer with 5 years working with time management, react",frontend_developer,0
+CAND_0645,1,phd,time management,Experienced frontend developer with 1 years working with time management,frontend_developer,0
+CAND_0646,9,phd,"teamwork, statistics, tableau, communication, sql","Experienced analyst with 9 years working with teamwork, statistics, tableau",analyst,0
+CAND_0647,8,master,"problem solving, hadoop, statistics, adaptability, leadership, sql, numpy, scipy, python","Experienced data scientist with 8 years working with problem solving, hadoop, statistics",data_scientist,1
+CAND_0648,6,bachelor,"requirements analysis, powerbi, communication, business intelligence, python","Experienced business analyst with 6 years working with requirements analysis, powerbi, communication",business_analyst,0
+CAND_0649,1,bachelor,"critical thinking, hyper-v, teamwork, communication, vmware, networking","Experienced system administrator with 1 years working with critical thinking, hyper-v, teamwork",system_administrator,0
+CAND_0650,6,bachelor,"prototyping, design, teamwork, html, wireframing, adobe creative suite, sketch, ui/ux","Experienced ui ux designer with 6 years working with prototyping, design, teamwork",ui_ux_designer,1
+CAND_0651,3,associate,"critical thinking, content writing, adaptability, communication, graphic design, content strategy, social media, creativity","Experienced content creator with 3 years working with critical thinking, content writing, adaptability",content_creator,1
+CAND_0652,11,associate,"project management, problem solving","Experienced project manager with 11 years working with project management, problem solving",project_manager,1
+CAND_0653,5,master,"php, html, problem solving, adaptability, sass, css, time management, javascript, angular","Experienced web developer with 5 years working with php, html, problem solving",web_developer,1
+CAND_0654,2,master,"risk management, teamwork, adaptability, creativity","Experienced project manager with 2 years working with risk management, teamwork, adaptability",project_manager,0
+CAND_0655,8,high_school,"critical thinking, adaptability, testing","Experienced developer with 8 years working with critical thinking, adaptability, testing",developer,0
+CAND_0656,8,high_school,"teamwork, html, sql, css, javascript, creativity","Experienced fullstack developer with 8 years working with teamwork, html, sql",fullstack_developer,1
+CAND_0657,4,high_school,"powerbi, excel, adaptability, sql, agile, python","Experienced business analyst with 4 years working with powerbi, excel, adaptability",business_analyst,1
+CAND_0658,1,bachelor,"ci/cd, communication, programming, creativity, testing","Experienced software developer with 1 years working with ci/cd, communication, programming",software_developer,1
+CAND_0659,2,phd,"design, creativity, wireframing, communication, css, ui/ux","Experienced ui ux designer with 2 years working with design, creativity, wireframing",ui_ux_designer,1
+CAND_0660,0,phd,"teamwork, adaptability, css","Experienced designer with 0 years working with teamwork, adaptability, css",designer,0
+CAND_0661,3,master,"excel, problem solving, tableau, sql, reporting, data analysis","Experienced analyst with 3 years working with excel, problem solving, tableau",analyst,1
+CAND_0662,1,phd,"problem solving, git","Experienced developer with 1 years working with problem solving, git",developer,0
+CAND_0663,0,phd,"adaptability, css, ui/ux","Experienced designer with 0 years working with adaptability, css, ui/ux",designer,0
+CAND_0664,6,associate,"leadership, vue, responsive design, react","Experienced frontend developer with 6 years working with leadership, vue, responsive design",frontend_developer,0
+CAND_0665,11,high_school,"scrum, leadership, problem solving, risk management","Experienced project manager with 11 years working with scrum, leadership, problem solving",project_manager,0
+CAND_0666,0,phd,"time management, reporting, powerbi, creativity","Experienced analyst with 0 years working with time management, reporting, powerbi",analyst,0
+CAND_0667,10,high_school,"seo, content strategy, creativity","Experienced content creator with 10 years working with seo, content strategy, creativity",content_creator,0
+CAND_0668,6,associate,"webpack, html, problem solving, vue, css, time management, javascript","Experienced frontend developer with 6 years working with webpack, html, problem solving",frontend_developer,1
+CAND_0669,2,high_school,"creativity, adaptability, react, angular, ui/ux","Experienced frontend developer with 2 years working with creativity, adaptability, react",frontend_developer,0
+CAND_0670,5,high_school,"figma, adobe creative suite, teamwork","Experienced ui ux designer with 5 years working with figma, adobe creative suite, teamwork",ui_ux_designer,0
+CAND_0671,7,master,"powerbi, excel, leadership, statistics, data analysis, python, creativity","Experienced analyst with 7 years working with powerbi, excel, leadership",analyst,1
+CAND_0672,1,associate,"pandas, excel, tableau, adaptability, sql, data visualization","Experienced data analyst with 1 years working with pandas, excel, tableau",data_analyst,1
+CAND_0673,3,high_school,"php, html, leadership, communication, mongodb, css, javascript","Experienced web developer with 3 years working with php, html, leadership",web_developer,1
+CAND_0674,2,associate,"kotlin, time management, react native, java, creativity","Experienced mobile developer with 2 years working with kotlin, time management, react native",mobile_developer,0
+CAND_0675,7,bachelor,"problem solving, adaptability, design, creativity","Experienced designer with 7 years working with problem solving, adaptability, design",designer,1
+CAND_0676,0,phd,"html, adaptability, react, sql, nodejs, mongodb, css, javascript, creativity","Experienced fullstack developer with 0 years working with html, adaptability, react",fullstack_developer,1
+CAND_0677,0,bachelor,"project management, scrum, risk management, leadership, communication, time management, confluence, creativity","Experienced project manager with 0 years working with project management, scrum, risk management",project_manager,1
+CAND_0678,3,associate,"go, php, docker, time management, java","Experienced backend developer with 3 years working with go, php, docker",backend_developer,0
+CAND_0679,10,phd,"prototyping, adaptability, user research, adobe creative suite, css, creativity","Experienced ui ux designer with 10 years working with prototyping, adaptability, user research",ui_ux_designer,0
+CAND_0680,0,master,"roadmap planning, leadership, wireframing, communication, agile, product management, a/b testing, analytics","Experienced product manager with 0 years working with roadmap planning, leadership, wireframing",product_manager,1
+CAND_0681,7,master,"critical thinking, design, adobe creative suite, time management, sketch, ui/ux","Experienced ui ux designer with 7 years working with critical thinking, design, adobe creative suite",ui_ux_designer,1
+CAND_0682,5,phd,"technical skills, teamwork, communication, sql, product management, analytics","Experienced product manager with 5 years working with technical skills, teamwork, communication",product_manager,1
+CAND_0683,1,associate,"sem, teamwork, digital marketing, communication, social media","Experienced digital marketer with 1 years working with sem, teamwork, digital marketing",digital_marketer,1
+CAND_0684,0,phd,"bash, active directory, teamwork, security, communication, powershell, windows, linux","Experienced system administrator with 0 years working with bash, active directory, teamwork",system_administrator,1
+CAND_0685,5,bachelor,"prototyping, teamwork, user research, css, sketch, creativity","Experienced ui ux designer with 5 years working with prototyping, teamwork, user research",ui_ux_designer,0
+CAND_0686,9,master,"critical thinking, content marketing, sem, problem solving, leadership, digital marketing, google ads, analytics, social media","Experienced digital marketer with 9 years working with critical thinking, content marketing, sem",digital_marketer,1
+CAND_0687,0,high_school,"teamwork, html, adaptability, communication, css","Experienced designer with 0 years working with teamwork, html, adaptability",designer,0
+CAND_0688,1,high_school,"quality assurance, bug tracking, security testing, adaptability, automation testing, selenium, testing","Experienced qa engineer with 1 years working with quality assurance, bug tracking, security testing",qa_engineer,1
+CAND_0689,1,associate,"sql, leadership, javascript, java","Experienced developer with 1 years working with sql, leadership, javascript",developer,0
+CAND_0690,1,high_school,"go, problem solving, api, communication, sql, kubernetes, java, creativity","Experienced backend developer with 1 years working with go, problem solving, api",backend_developer,1
+CAND_0691,3,bachelor,"html, communication, css, postgresql, javascript","Experienced web developer with 3 years working with html, communication, css",web_developer,1
+CAND_0692,1,associate,"design, creativity, html, adobe creative suite, time management, sketch, ui/ux","Experienced ui ux designer with 1 years working with design, creativity, html",ui_ux_designer,1
+CAND_0693,0,master,"agile, leadership, git, critical thinking","Experienced developer with 0 years working with agile, leadership, git",developer,0
+CAND_0694,0,associate,"problem solving, content writing, communication","Experienced content creator with 0 years working with problem solving, content writing, communication",content_creator,1
+CAND_0695,9,bachelor,"programming, c++, critical thinking, docker","Experienced software developer with 9 years working with programming, c++, critical thinking",software_developer,1
+CAND_0696,1,phd,"technical skills, adaptability, communication, user research, sql, product management, analytics, creativity","Experienced product manager with 1 years working with technical skills, adaptability, communication",product_manager,1
+CAND_0697,10,phd,"problem solving, adaptability, sql, java, javascript, creativity","Experienced developer with 10 years working with problem solving, adaptability, sql",developer,0
+CAND_0698,4,high_school,"python, adaptability, sql, git, programming, java, creativity","Experienced developer with 4 years working with python, adaptability, sql",developer,1
+CAND_0699,1,high_school,"critical thinking, teamwork, adaptability, photoshop, print design","Experienced graphic designer with 1 years working with critical thinking, teamwork, adaptability",graphic_designer,0
+CAND_0700,0,phd,"content writing, copywriting, problem solving, adaptability, communication, content strategy, social media","Experienced content creator with 0 years working with content writing, copywriting, problem solving",content_creator,1
+CAND_0701,0,associate,"content writing, copywriting, leadership, communication, graphic design, seo, social media","Experienced content creator with 0 years working with content writing, copywriting, leadership",content_creator,1
+CAND_0702,8,master,"adaptability, monitoring, docker, time management, creativity, linux","Experienced devops engineer with 8 years working with adaptability, monitoring, docker",devops_engineer,1
+CAND_0703,0,bachelor,"critical thinking, machine learning, pandas, teamwork, excel, statistics, tableau, sql, time management, python","Experienced data analyst with 0 years working with critical thinking, machine learning, pandas",data_analyst,1
+CAND_0704,8,master,"time management, terraform, creativity","Experienced devops engineer with 8 years working with time management, terraform, creativity",devops_engineer,0
+CAND_0705,9,bachelor,"problem solving, wireframing, communication","Experienced ui ux designer with 9 years working with problem solving, wireframing, communication",ui_ux_designer,0
+CAND_0706,2,associate,"adaptability, agile, c#, programming, javascript, java, creativity, testing","Experienced software developer with 2 years working with adaptability, agile, c#",software_developer,1
+CAND_0707,0,phd,"spark, critical thinking, teamwork, hadoop, adaptability","Experienced data scientist with 0 years working with spark, critical thinking, teamwork",data_scientist,0
+CAND_0708,0,master,"excel, problem solving, adaptability, reporting, data analysis, python, creativity","Experienced analyst with 0 years working with excel, problem solving, adaptability",analyst,1
+CAND_0709,6,master,"performance testing, teamwork, communication, selenium, security testing","Experienced qa engineer with 6 years working with performance testing, teamwork, communication",qa_engineer,0
+CAND_0710,3,high_school,"critical thinking, machine learning, statistics, tableau, time management, r, data visualization","Experienced data analyst with 3 years working with critical thinking, machine learning, statistics",data_analyst,0
+CAND_0711,9,master,"roadmap planning, critical thinking, communication, user research, product management, analytics","Experienced product manager with 9 years working with roadmap planning, critical thinking, communication",product_manager,1
+CAND_0712,0,master,"critical thinking, c#, c++, time management, programming, java, creativity","Experienced software developer with 0 years working with critical thinking, c#, c++",software_developer,1
+CAND_0713,0,master,"critical thinking, problem solving, leadership, api, sql, kubernetes","Experienced backend developer with 0 years working with critical thinking, problem solving, leadership",backend_developer,1
+CAND_0714,8,associate,"critical thinking, java, sql, programming, python, creativity","Experienced developer with 8 years working with critical thinking, java, sql",developer,1
+CAND_0715,8,phd,"critical thinking, webpack, php, html, vue, sass, css, javascript, angular","Experienced web developer with 8 years working with critical thinking, webpack, php",web_developer,1
+CAND_0716,3,associate,"roadmap planning, wireframing, communication, sql, product management, time management","Experienced product manager with 3 years working with roadmap planning, wireframing, communication",product_manager,1
+CAND_0717,8,associate,"bash, teamwork, leadership, vmware, powershell, creativity","Experienced system administrator with 8 years working with bash, teamwork, leadership",system_administrator,0
+CAND_0718,3,associate,"critical thinking, time management, communication","Experienced designer with 3 years working with critical thinking, time management, communication",designer,0
+CAND_0719,11,phd,"communication, c++, time management, java, python","Experienced software developer with 11 years working with communication, c++, time management",software_developer,0
+CAND_0720,4,high_school,"go, c#, adaptability, kubernetes","Experienced backend developer with 4 years working with go, c#, adaptability",backend_developer,0
+CAND_0721,2,bachelor,"teamwork, communication","Experienced software developer with 2 years working with teamwork, communication",software_developer,0
+CAND_0722,5,bachelor,"kotlin, leadership, swift, react native","Experienced mobile developer with 5 years working with kotlin, leadership, swift",mobile_developer,0
+CAND_0723,2,phd,"time management, vue, adaptability, creativity","Experienced web developer with 2 years working with time management, vue, adaptability",web_developer,0
+CAND_0724,5,high_school,"sql, agile, javascript, python, creativity, testing","Experienced developer with 5 years working with sql, agile, javascript",developer,0
+CAND_0725,6,bachelor,"sem, digital marketing, communication, time management, seo, analytics, creativity","Experienced digital marketer with 6 years working with sem, digital marketing, communication",digital_marketer,1
+CAND_0726,1,phd,"mobile, teamwork, kotlin, adaptability, java, swift","Experienced mobile developer with 1 years working with mobile, teamwork, kotlin",mobile_developer,1
+CAND_0727,0,associate,"adaptability, ui/ux","Experienced designer with 0 years working with adaptability, ui/ux",designer,0
+CAND_0728,9,associate,"critical thinking, problem solving, tableau, sql, reporting","Experienced analyst with 9 years working with critical thinking, problem solving, tableau",analyst,0
+CAND_0729,3,master,"critical thinking, communication, c#, c++, programming, python","Experienced software developer with 3 years working with critical thinking, communication, c#",software_developer,1
+CAND_0730,1,high_school,"critical thinking, excel, reporting, data analysis, python","Experienced analyst with 1 years working with critical thinking, excel, reporting",analyst,1
+CAND_0731,3,associate,"requirements analysis, process modeling, excel, leadership, sql, python, creativity","Experienced business analyst with 3 years working with requirements analysis, process modeling, excel",business_analyst,1
+CAND_0732,6,phd,"teamwork, prototyping, design","Experienced designer with 6 years working with teamwork, prototyping, design",designer,1
+CAND_0733,2,associate,"problem solving, communication, agile, product management, a/b testing, sql","Experienced product manager with 2 years working with problem solving, communication, agile",product_manager,1
+CAND_0734,6,bachelor,"content writing, copywriting, communication, seo, creativity","Experienced content creator with 6 years working with content writing, copywriting, communication",content_creator,1
+CAND_0735,0,bachelor,"adaptability, communication, sass, nodejs, time management, typescript","Experienced web developer with 0 years working with adaptability, communication, sass",web_developer,0
+CAND_0736,9,associate,"facebook ads, sem, content marketing, teamwork","Experienced digital marketer with 9 years working with facebook ads, sem, content marketing",digital_marketer,0
+CAND_0737,5,high_school,"design, indesign, branding, leadership, communication, photoshop, adobe creative suite, typography, time management, print design","Experienced graphic designer with 5 years working with design, indesign, branding",graphic_designer,1
+CAND_0738,6,bachelor,"time management, communication, statistics, creativity","Experienced analyst with 6 years working with time management, communication, statistics",analyst,0
+CAND_0739,1,phd,"programming, c++, time management, creativity","Experienced software developer with 1 years working with programming, c++, time management",software_developer,1
+CAND_0740,9,master,"critical thinking, powerbi, r, time management, creativity","Experienced analyst with 9 years working with critical thinking, powerbi, r",analyst,0
+CAND_0741,1,phd,"wordpress, copywriting, adaptability, communication, time management, video editing, seo, content strategy","Experienced content creator with 1 years working with wordpress, copywriting, adaptability",content_creator,0
+CAND_0742,0,phd,"critical thinking, ui/ux, adobe creative suite, design","Experienced designer with 0 years working with critical thinking, ui/ux, adobe creative suite",designer,1
+CAND_0743,1,master,"critical thinking, leadership, api, communication, sql","Experienced backend developer with 1 years working with critical thinking, leadership, api",backend_developer,1
+CAND_0744,9,bachelor,"problem solving, teamwork, devops, docker","Experienced fullstack developer with 9 years working with problem solving, teamwork, devops",fullstack_developer,0
+CAND_0745,6,associate,"critical thinking, content writing, teamwork, copywriting, communication, seo","Experienced content creator with 6 years working with critical thinking, content writing, teamwork",content_creator,1
+CAND_0746,4,phd,"mobile, kotlin, adaptability, flutter, google play, firebase, time management, swift, creativity","Experienced mobile developer with 4 years working with mobile, kotlin, adaptability",mobile_developer,1
+CAND_0747,10,master,"adaptability, communication, time management, programming, javascript","Experienced developer with 10 years working with adaptability, communication, time management",developer,1
+CAND_0748,7,phd,"critical thinking, content strategy, social media, leadership","Experienced content creator with 7 years working with critical thinking, content strategy, social media",content_creator,0
+CAND_0749,1,master,"teamwork, communication, user research, product management, creativity","Experienced product manager with 1 years working with teamwork, communication, user research",product_manager,1
+CAND_0750,1,high_school,"bug tracking, adaptability, communication, manual testing, automation testing","Experienced qa engineer with 1 years working with bug tracking, adaptability, communication",qa_engineer,0
+CAND_0751,1,phd,"copywriting, problem solving, seo, wordpress, social media, creativity","Experienced content creator with 1 years working with copywriting, problem solving, seo",content_creator,0
+CAND_0752,7,associate,"teamwork, design, communication, adobe creative suite, creativity","Experienced graphic designer with 7 years working with teamwork, design, communication",graphic_designer,1
+CAND_0753,11,bachelor,"html, problem solving, aws, communication, sql, nodejs, mongodb, css, javascript, python","Experienced fullstack developer with 11 years working with html, problem solving, aws",fullstack_developer,1
+CAND_0754,0,phd,"leadership, digital marketing, google ads, facebook ads, analytics, social media","Experienced digital marketer with 0 years working with leadership, digital marketing, google ads",digital_marketer,1
+CAND_0755,1,associate,"teamwork, excel, statistics, tableau, adaptability, sql","Experienced data analyst with 1 years working with teamwork, excel, statistics",data_analyst,1
+CAND_0756,1,associate,"quality assurance, problem solving, ci/cd, automation testing, testing","Experienced qa engineer with 1 years working with quality assurance, problem solving, ci/cd",qa_engineer,1
+CAND_0757,0,bachelor,"security, communication, powershell, networking, windows, linux","Experienced system administrator with 0 years working with security, communication, powershell",system_administrator,1
+CAND_0758,6,associate,"time management, google play, flutter, leadership","Experienced mobile developer with 6 years working with time management, google play, flutter",mobile_developer,0
+CAND_0759,0,high_school,"app store, flutter, swift, communication","Experienced mobile developer with 0 years working with app store, flutter, swift",mobile_developer,0
+CAND_0760,5,phd,"project management, adaptability, communication, critical thinking","Experienced project manager with 5 years working with project management, adaptability, communication",project_manager,1
+CAND_0761,11,phd,"problem solving, terraform, aws, linux, docker, time management, ansible","Experienced devops engineer with 11 years working with problem solving, terraform, aws",devops_engineer,1
+CAND_0762,2,associate,"project management, leadership, agile, time management, pmp, confluence","Experienced project manager with 2 years working with project management, leadership, agile",project_manager,1
+CAND_0763,5,master,"requirements analysis, powerbi, agile, business intelligence, creativity","Experienced business analyst with 5 years working with requirements analysis, powerbi, agile",business_analyst,0
+CAND_0764,5,bachelor,"sql, problem solving, r, adaptability","Experienced analyst with 5 years working with sql, problem solving, r",analyst,0
+CAND_0765,8,master,"technical skills, adaptability, communication, agile, product management, a/b testing, analytics","Experienced product manager with 8 years working with technical skills, adaptability, communication",product_manager,1
+CAND_0766,6,master,"powershell, bash, networking, adaptability","Experienced system administrator with 6 years working with powershell, bash, networking",system_administrator,0
+CAND_0767,1,associate,"critical thinking, analytics, sem","Experienced digital marketer with 1 years working with critical thinking, analytics, sem",digital_marketer,0
+CAND_0768,4,bachelor,"time management, business intelligence, tableau","Experienced business analyst with 4 years working with time management, business intelligence, tableau",business_analyst,0
+CAND_0769,4,bachelor,"agile, technical skills, teamwork, user research","Experienced product manager with 4 years working with agile, technical skills, teamwork",product_manager,0
+CAND_0770,8,high_school,"critical thinking, active directory, time management, vmware, networking","Experienced system administrator with 8 years working with critical thinking, active directory, time management",system_administrator,0
+CAND_0771,9,associate,"roadmap planning, technical skills, communication, user research, sql","Experienced product manager with 9 years working with roadmap planning, technical skills, communication",product_manager,0
+CAND_0772,9,bachelor,"critical thinking, branding, indesign, color theory, web design, creativity","Experienced graphic designer with 9 years working with critical thinking, branding, indesign",graphic_designer,0
+CAND_0773,0,bachelor,"communication, monitoring, networking, windows, linux","Experienced system administrator with 0 years working with communication, monitoring, networking",system_administrator,1
+CAND_0774,3,bachelor,"problem solving, leadership, azure, aws, monitoring, kubernetes, docker, linux","Experienced devops engineer with 3 years working with problem solving, leadership, azure",devops_engineer,1
+CAND_0775,2,bachelor,"teamwork, ci/cd, communication, agile, time management, programming","Experienced software developer with 2 years working with teamwork, ci/cd, communication",software_developer,1
+CAND_0776,0,associate,"critical thinking, powerbi, excel, leadership, statistics, sql, time management, data analysis, python","Experienced analyst with 0 years working with critical thinking, powerbi, excel",analyst,1
+CAND_0777,7,associate,"manual testing, performance testing, teamwork, critical thinking","Experienced qa engineer with 7 years working with manual testing, performance testing, teamwork",qa_engineer,0
+CAND_0778,0,high_school,"prototyping, design, problem solving, leadership, communication, figma, adobe creative suite, css","Experienced designer with 0 years working with prototyping, design, problem solving",designer,1
+CAND_0779,4,master,"leadership, analytics, google ads","Experienced digital marketer with 4 years working with leadership, analytics, google ads",digital_marketer,0
+CAND_0780,2,associate,"problem solving, leadership, statistics, sql, numpy, scipy, python","Experienced data scientist with 2 years working with problem solving, leadership, statistics",data_scientist,1
+CAND_0781,1,phd,"teamwork, nodejs, docker, java, creativity","Experienced backend developer with 1 years working with teamwork, nodejs, docker",backend_developer,0
+CAND_0782,6,master,"java, communication, mobile, react native","Experienced mobile developer with 6 years working with java, communication, mobile",mobile_developer,1
+CAND_0783,0,master,"critical thinking, html, leadership, vue, adaptability, react, css, javascript, angular","Experienced frontend developer with 0 years working with critical thinking, html, leadership",frontend_developer,1
+CAND_0784,6,master,"adaptability, communication, sql, time management, python","Experienced data scientist with 6 years working with adaptability, communication, sql",data_scientist,1
+CAND_0785,6,high_school,"prototyping, html, communication, figma, sketch","Experienced ui ux designer with 6 years working with prototyping, html, communication",ui_ux_designer,0
+CAND_0786,7,high_school,"roadmap planning, critical thinking, wireframing, communication, user research, agile, product management, sql, creativity","Experienced product manager with 7 years working with roadmap planning, critical thinking, wireframing",product_manager,1
+CAND_0787,1,phd,"bash, teamwork, security, time management, vmware, networking","Experienced system administrator with 1 years working with bash, teamwork, security",system_administrator,0
+CAND_0788,1,master,"critical thinking, wordpress, teamwork, adaptability, content strategy, analytics","Experienced content creator with 1 years working with critical thinking, wordpress, teamwork",content_creator,0
+CAND_0789,4,associate,"leadership, agile, programming, creativity, testing","Experienced software developer with 4 years working with leadership, agile, programming",software_developer,1
+CAND_0790,5,high_school,"teamwork, problem solving, communication, graphic design, content strategy, analytics","Experienced content creator with 5 years working with teamwork, problem solving, communication",content_creator,0
+CAND_0791,0,phd,"communication, css, design","Experienced designer with 0 years working with communication, css, design",designer,1
+CAND_0792,11,phd,"agile, python, teamwork","Experienced software developer with 11 years working with agile, python, teamwork",software_developer,0
+CAND_0793,3,bachelor,"hyper-v, teamwork, active directory, adaptability, time management, windows, linux","Experienced system administrator with 3 years working with hyper-v, teamwork, active directory",system_administrator,1
+CAND_0794,6,phd,"teamwork, ui/ux, figma, design","Experienced designer with 6 years working with teamwork, ui/ux, figma",designer,1
+CAND_0795,7,phd,"critical thinking, content marketing, sem, email marketing, digital marketing, communication, facebook ads, analytics","Experienced digital marketer with 7 years working with critical thinking, content marketing, sem",digital_marketer,1
+CAND_0796,11,master,"teamwork, c++, time management, programming, python","Experienced software developer with 11 years working with teamwork, c++, time management",software_developer,1
+CAND_0797,5,associate,"pandas, tensorflow, deep learning, time management, scipy, creativity","Experienced data scientist with 5 years working with pandas, tensorflow, deep learning",data_scientist,0
+CAND_0798,7,associate,"time management, figma, ui/ux, critical thinking","Experienced designer with 7 years working with time management, figma, ui/ux",designer,0
+CAND_0799,0,phd,"critical thinking, communication, leadership, conversion optimization","Experienced digital marketer with 0 years working with critical thinking, communication, leadership",digital_marketer,0
+CAND_0800,0,master,"critical thinking, teamwork, excel, communication, data analysis","Experienced analyst with 0 years working with critical thinking, teamwork, excel",analyst,1
+CAND_0801,1,associate,"problem solving, react, aws, docker, time management","Experienced fullstack developer with 1 years working with problem solving, react, aws",fullstack_developer,0
+CAND_0802,10,associate,"critical thinking, quality assurance, leadership, ci/cd, manual testing, automation testing, selenium, testing","Experienced qa engineer with 10 years working with critical thinking, quality assurance, leadership",qa_engineer,1
+CAND_0803,0,phd,"powerbi, excel, teamwork, statistics, communication, data analysis, python","Experienced analyst with 0 years working with powerbi, excel, teamwork",analyst,1
+CAND_0804,8,high_school,"requirements analysis, powerbi, teamwork, business intelligence, r, time management, python","Experienced business analyst with 8 years working with requirements analysis, powerbi, teamwork",business_analyst,0
+CAND_0805,6,high_school,"gitlab ci, leadership, adaptability, grafana, creativity","Experienced devops engineer with 6 years working with gitlab ci, leadership, adaptability",devops_engineer,0
+CAND_0806,5,bachelor,"programming, problem solving, critical thinking","Experienced software developer with 5 years working with programming, problem solving, critical thinking",software_developer,1
+CAND_0807,7,bachelor,"time management, statistics, reporting","Experienced analyst with 7 years working with time management, statistics, reporting",analyst,0
+CAND_0808,2,phd,"sql, python, java, communication","Experienced developer with 2 years working with sql, python, java",developer,0
+CAND_0809,3,master,"teamwork, security, bash, creativity","Experienced system administrator with 3 years working with teamwork, security, bash",system_administrator,0
+CAND_0810,3,bachelor,"time management, adobe creative suite, ui/ux","Experienced designer with 3 years working with time management, adobe creative suite, ui/ux",designer,0
+CAND_0811,3,high_school,"mobile, push notifications, problem solving, flutter, firebase, time management","Experienced mobile developer with 3 years working with mobile, push notifications, problem solving",mobile_developer,1
+CAND_0812,9,associate,"postgresql, leadership, aws, mongodb, docker","Experienced fullstack developer with 9 years working with postgresql, leadership, aws",fullstack_developer,0
+CAND_0813,3,associate,"project management, agile, communication, creativity","Experienced project manager with 3 years working with project management, agile, communication",project_manager,1
+CAND_0814,1,master,"gitlab ci, adaptability, terraform, ansible","Experienced devops engineer with 1 years working with gitlab ci, adaptability, terraform",devops_engineer,0
+CAND_0815,3,high_school,"critical thinking, teamwork, html, sql, nodejs, css, javascript","Experienced fullstack developer with 3 years working with critical thinking, teamwork, html",fullstack_developer,1
+CAND_0816,7,phd,"requirements analysis, problem solving, tableau, adaptability, r, time management, python","Experienced business analyst with 7 years working with requirements analysis, problem solving, tableau",business_analyst,0
+CAND_0817,10,phd,"time management, requirements analysis, powerbi","Experienced business analyst with 10 years working with time management, requirements analysis, powerbi",business_analyst,0
+CAND_0818,8,phd,"terraform, aws, monitoring, communication, linux, docker, jenkins, ansible","Experienced devops engineer with 8 years working with terraform, aws, monitoring",devops_engineer,1
+CAND_0819,11,bachelor,"problem solving, adaptability, communication, linux, kubernetes, docker, ansible","Experienced devops engineer with 11 years working with problem solving, adaptability, communication",devops_engineer,1
+CAND_0820,9,associate,"project management, critical thinking, leadership, communication, agile","Experienced project manager with 9 years working with project management, critical thinking, leadership",project_manager,1
+CAND_0821,6,high_school,"html, adaptability, sql, mongodb, css, postgresql, javascript","Experienced fullstack developer with 6 years working with html, adaptability, sql",fullstack_developer,1
+CAND_0822,5,master,"video editing, teamwork","Experienced content creator with 5 years working with video editing, teamwork",content_creator,0
+CAND_0823,1,associate,"teamwork, problem solving, statistics, adaptability, sql, numpy, python","Experienced data scientist with 1 years working with teamwork, problem solving, statistics",data_scientist,1
+CAND_0824,9,high_school,"go, php, api, sql, docker, java, creativity","Experienced backend developer with 9 years working with go, php, api",backend_developer,1
+CAND_0825,7,associate,"critical thinking, design, creativity, wireframing, figma, adobe creative suite, ui/ux","Experienced ui ux designer with 7 years working with critical thinking, design, creativity",ui_ux_designer,1
+CAND_0826,2,high_school,"project management, risk management, critical thinking, problem solving, pmp, creativity","Experienced project manager with 2 years working with project management, risk management, critical thinking",project_manager,1
+CAND_0827,0,bachelor,"design, html, adobe creative suite, css, creativity","Experienced designer with 0 years working with design, html, adobe creative suite",designer,1
+CAND_0828,8,phd,"programming, python, adaptability, java","Experienced developer with 8 years working with programming, python, adaptability",developer,1
+CAND_0829,6,phd,"adaptability, communication, user research, product management, a/b testing, analytics, creativity","Experienced product manager with 6 years working with adaptability, communication, user research",product_manager,1
+CAND_0830,1,high_school,"critical thinking, adaptability, communication","Experienced graphic designer with 1 years working with critical thinking, adaptability, communication",graphic_designer,0
+CAND_0831,5,associate,"responsive design, teamwork, html, css, javascript, angular","Experienced frontend developer with 5 years working with responsive design, teamwork, html",frontend_developer,1
+CAND_0832,5,bachelor,"problem solving, wireframing, communication, user research, agile, product management, analytics","Experienced product manager with 5 years working with problem solving, wireframing, communication",product_manager,1
+CAND_0833,8,master,"powerbi, leadership, statistics, time management, python, creativity","Experienced analyst with 8 years working with powerbi, leadership, statistics",analyst,0
+CAND_0834,4,phd,"problem solving, communication, sql, git, time management, python, testing","Experienced developer with 4 years working with problem solving, communication, sql",developer,0
+CAND_0835,2,phd,"mongodb, communication","Experienced fullstack developer with 2 years working with mongodb, communication",fullstack_developer,0
+CAND_0836,11,master,"programming, teamwork, creativity","Experienced software developer with 11 years working with programming, teamwork, creativity",software_developer,1
+CAND_0837,1,master,"critical thinking, pandas, excel, problem solving, sql, data visualization, creativity","Experienced data analyst with 1 years working with critical thinking, pandas, excel",data_analyst,1
+CAND_0838,4,bachelor,"time management, teamwork, leadership, css","Experienced ui ux designer with 4 years working with time management, teamwork, leadership",ui_ux_designer,0
+CAND_0839,2,associate,"php, teamwork, problem solving, angular, typescript","Experienced web developer with 2 years working with php, teamwork, problem solving",web_developer,0
+CAND_0840,1,associate,"webpack, responsive design, problem solving, leadership, vue, adaptability, figma","Experienced frontend developer with 1 years working with webpack, responsive design, problem solving",frontend_developer,0
+CAND_0841,10,associate,"problem solving, adaptability, communication","Experienced devops engineer with 10 years working with problem solving, adaptability, communication",devops_engineer,0
+CAND_0842,0,master,"communication, figma, ui/ux","Experienced designer with 0 years working with communication, figma, ui/ux",designer,0
+CAND_0843,2,master,"problem solving, sass, typescript","Experienced frontend developer with 2 years working with problem solving, sass, typescript",frontend_developer,0
+CAND_0844,0,master,"teamwork, html, leadership, adaptability, css, javascript","Experienced web developer with 0 years working with teamwork, html, leadership",web_developer,1
+CAND_0845,7,master,"agile, problem solving, adaptability, critical thinking","Experienced business analyst with 7 years working with agile, problem solving, adaptability",business_analyst,0
+CAND_0846,3,associate,"html, problem solving, leadership, sql, css, time management, javascript","Experienced fullstack developer with 3 years working with html, problem solving, leadership",fullstack_developer,1
+CAND_0847,7,bachelor,"vmware, networking, communication, monitoring","Experienced system administrator with 7 years working with vmware, networking, communication",system_administrator,0
+CAND_0848,2,high_school,"critical thinking, problem solving, communication, monitoring, vmware, windows, linux","Experienced system administrator with 2 years working with critical thinking, problem solving, communication",system_administrator,1
+CAND_0849,3,bachelor,"critical thinking, leadership, security, powershell, networking, windows, linux","Experienced system administrator with 3 years working with critical thinking, leadership, security",system_administrator,1
+CAND_0850,0,master,"critical thinking, sem, email marketing, leadership, digital marketing, adaptability","Experienced digital marketer with 0 years working with critical thinking, sem, email marketing",digital_marketer,1
+CAND_0851,6,associate,"problem solving, api, azure, sql, python, creativity","Experienced backend developer with 6 years working with problem solving, api, azure",backend_developer,1
+CAND_0852,5,associate,"powerbi, excel, adaptability, time management, data analysis, creativity","Experienced analyst with 5 years working with powerbi, excel, adaptability",analyst,1
+CAND_0853,1,phd,"gitlab ci, problem solving, leadership, azure, monitoring, docker, creativity, linux","Experienced devops engineer with 1 years working with gitlab ci, problem solving, leadership",devops_engineer,1
+CAND_0854,1,high_school,"microservices, html, adaptability, react, sql, css, docker, time management, javascript","Experienced fullstack developer with 1 years working with microservices, html, adaptability",fullstack_developer,1
+CAND_0855,5,bachelor,"sql, javascript, python, critical thinking","Experienced developer with 5 years working with sql, javascript, python",developer,0
+CAND_0856,10,phd,"machine learning, pandas, teamwork, sql, numpy, python","Experienced data scientist with 10 years working with machine learning, pandas, teamwork",data_scientist,1
+CAND_0857,8,bachelor,"critical thinking, html, docker, react, sql, mongodb, css, postgresql, javascript, creativity","Experienced fullstack developer with 8 years working with critical thinking, html, docker",fullstack_developer,1
+CAND_0858,6,phd,"design, web design, photoshop, adobe creative suite, print design, creativity","Experienced graphic designer with 6 years working with design, web design, photoshop",graphic_designer,1
+CAND_0859,5,phd,"pandas, tensorflow, hadoop, leadership, numpy","Experienced data scientist with 5 years working with pandas, tensorflow, hadoop",data_scientist,0
+CAND_0860,0,phd,"api, sql, kubernetes, docker, java, creativity","Experienced backend developer with 0 years working with api, sql, kubernetes",backend_developer,1
+CAND_0861,7,associate,"critical thinking, problem solving, statistics, reporting, time management","Experienced analyst with 7 years working with critical thinking, problem solving, statistics",analyst,0
+CAND_0862,8,bachelor,"teamwork, problem solving, leadership, api, sql, c#, docker, java, python","Experienced backend developer with 8 years working with teamwork, problem solving, leadership",backend_developer,1
+CAND_0863,1,phd,"webpack, php, teamwork, html, react, css, javascript, angular, creativity","Experienced web developer with 1 years working with webpack, php, teamwork",web_developer,1
+CAND_0864,0,phd,"requirements analysis, excel, tableau, adaptability, sql, agile, business intelligence","Experienced business analyst with 0 years working with requirements analysis, excel, tableau",business_analyst,1
+CAND_0865,1,high_school,"leadership, adaptability, sql, git, programming, javascript","Experienced developer with 1 years working with leadership, adaptability, sql",developer,1
+CAND_0866,10,bachelor,"microservices, html, react, sql, css, docker, time management, javascript, python","Experienced fullstack developer with 10 years working with microservices, html, react",fullstack_developer,1
+CAND_0867,0,associate,"prototyping, design, html, leadership, adaptability, communication, figma","Experienced designer with 0 years working with prototyping, design, html",designer,1
+CAND_0868,1,high_school,"machine learning, pandas, teamwork, excel, sql, time management","Experienced data analyst with 1 years working with machine learning, pandas, teamwork",data_analyst,1
+CAND_0869,1,high_school,"webpack, leadership, communication, time management, typescript","Experienced frontend developer with 1 years working with webpack, leadership, communication",frontend_developer,0
+CAND_0870,1,high_school,"content writing, wordpress, teamwork, copywriting, communication, video editing, time management, content strategy, social media, creativity","Experienced content creator with 1 years working with content writing, wordpress, teamwork",content_creator,1
+CAND_0871,1,bachelor,"critical thinking, leadership, ci/cd, performance testing","Experienced qa engineer with 1 years working with critical thinking, leadership, ci/cd",qa_engineer,0
+CAND_0872,10,associate,"grafana, teamwork, gitlab ci","Experienced devops engineer with 10 years working with grafana, teamwork, gitlab ci",devops_engineer,0
+CAND_0873,8,associate,"critical thinking, design, problem solving, adobe creative suite, ui/ux","Experienced designer with 8 years working with critical thinking, design, problem solving",designer,1
+CAND_0874,0,associate,"time management, leadership, adaptability","Experienced data scientist with 0 years working with time management, leadership, adaptability",data_scientist,0
+CAND_0875,3,bachelor,"critical thinking, quality assurance, creativity, ci/cd, api testing, automation testing, selenium, testing","Experienced qa engineer with 3 years working with critical thinking, quality assurance, creativity",qa_engineer,1
+CAND_0876,9,phd,"quality assurance, ci/cd, adaptability, testing, security testing","Experienced qa engineer with 9 years working with quality assurance, ci/cd, adaptability",qa_engineer,1
+CAND_0877,0,associate,"design, html, figma, adobe creative suite, creativity","Experienced designer with 0 years working with design, html, figma",designer,1
+CAND_0878,2,master,"project management, risk management, critical thinking, jira, communication, agile, pmp","Experienced project manager with 2 years working with project management, risk management, critical thinking",project_manager,1
+CAND_0879,0,bachelor,"teamwork, bug tracking, leadership, api testing, automation testing, selenium","Experienced qa engineer with 0 years working with teamwork, bug tracking, leadership",qa_engineer,0
+CAND_0880,6,master,"quality assurance, bug tracking, ci/cd, api testing, adaptability, communication, automation testing, testing","Experienced qa engineer with 6 years working with quality assurance, bug tracking, ci/cd",qa_engineer,1
+CAND_0881,9,phd,"machine learning, tableau, adaptability, python, creativity","Experienced data analyst with 9 years working with machine learning, tableau, adaptability",data_analyst,0
+CAND_0882,0,master,"bash, communication, monitoring, vmware, networking, windows, linux","Experienced system administrator with 0 years working with bash, communication, monitoring",system_administrator,1
+CAND_0883,5,bachelor,"webpack, teamwork, html, leadership, communication, css, javascript, ui/ux","Experienced frontend developer with 5 years working with webpack, teamwork, html",frontend_developer,1
+CAND_0884,0,phd,"manual testing, teamwork, adaptability, selenium","Experienced qa engineer with 0 years working with manual testing, teamwork, adaptability",qa_engineer,0
+CAND_0885,7,bachelor,"content writing, teamwork, communication, graphic design, seo","Experienced content creator with 7 years working with content writing, teamwork, communication",content_creator,1
+CAND_0886,6,associate,"teamwork, git, creativity","Experienced developer with 6 years working with teamwork, git, creativity",developer,0
+CAND_0887,1,phd,"content marketing, sem, communication, email marketing","Experienced digital marketer with 1 years working with content marketing, sem, communication",digital_marketer,0
+CAND_0888,8,master,"teamwork, figma, communication, creativity","Experienced designer with 8 years working with teamwork, figma, communication",designer,0
+CAND_0889,9,master,"automation testing, teamwork, performance testing, selenium","Experienced qa engineer with 9 years working with automation testing, teamwork, performance testing",qa_engineer,0
+CAND_0890,1,high_school,"java, adaptability","Experienced software developer with 1 years working with java, adaptability",software_developer,0
+CAND_0891,5,high_school,"mobile, teamwork, push notifications, app store, kotlin, problem solving, java","Experienced mobile developer with 5 years working with mobile, teamwork, push notifications",mobile_developer,1
+CAND_0892,10,phd,"docker, creativity, linux","Experienced devops engineer with 10 years working with docker, creativity, linux",devops_engineer,1
+CAND_0893,4,associate,"design, branding, color theory, adaptability, adobe creative suite, typography, time management","Experienced graphic designer with 4 years working with design, branding, color theory",graphic_designer,1
+CAND_0894,5,high_school,"prototyping, design, html, problem solving, adobe creative suite, time management","Experienced designer with 5 years working with prototyping, design, html",designer,1
+CAND_0895,7,high_school,"jira, leadership, problem solving, adaptability, communication, agile, confluence","Experienced project manager with 7 years working with jira, leadership, problem solving",project_manager,0
+CAND_0896,1,master,"critical thinking, design, leadership, communication, adobe creative suite","Experienced graphic designer with 1 years working with critical thinking, design, leadership",graphic_designer,1
+CAND_0897,7,associate,"email marketing, problem solving, digital marketing, adaptability, social media, creativity","Experienced digital marketer with 7 years working with email marketing, problem solving, digital marketing",digital_marketer,1
+CAND_0898,10,high_school,"critical thinking, creativity, html, css, time management, javascript, typescript","Experienced web developer with 10 years working with critical thinking, creativity, html",web_developer,1
+CAND_0899,8,phd,"problem solving, statistics, tableau, sql, python","Experienced analyst with 8 years working with problem solving, statistics, tableau",analyst,0
+CAND_0900,9,high_school,"teamwork, api, aws, sql, java, python","Experienced backend developer with 9 years working with teamwork, api, aws",backend_developer,1
+CAND_0901,4,high_school,"programming, time management, python, sql","Experienced developer with 4 years working with programming, time management, python",developer,1
+CAND_0902,2,phd,"critical thinking, communication, kubernetes, docker, time management, linux","Experienced devops engineer with 2 years working with critical thinking, communication, kubernetes",devops_engineer,1
+CAND_0903,5,phd,"design, problem solving, leadership, adobe creative suite, time management","Experienced graphic designer with 5 years working with design, problem solving, leadership",graphic_designer,1
+CAND_0904,6,phd,"microservices, api, aws, sql, time management, python","Experienced backend developer with 6 years working with microservices, api, aws",backend_developer,1
+CAND_0905,6,associate,"critical thinking, prototyping, teamwork, communication, figma, sketch","Experienced ui ux designer with 6 years working with critical thinking, prototyping, teamwork",ui_ux_designer,0
+CAND_0906,0,master,"quality assurance, performance testing, problem solving, ci/cd, testing","Experienced qa engineer with 0 years working with quality assurance, performance testing, problem solving",qa_engineer,1
+CAND_0907,1,bachelor,"content writing, leadership, communication, content strategy, video editing, wordpress","Experienced content creator with 1 years working with content writing, leadership, communication",content_creator,1
+CAND_0908,8,master,"excel, leadership, r, time management, data analysis, python","Experienced analyst with 8 years working with excel, leadership, r",analyst,1
+CAND_0909,5,high_school,"time management, css","Experienced ui ux designer with 5 years working with time management, css",ui_ux_designer,0
+CAND_0910,1,associate,"excel, problem solving, adaptability, sql, r, data analysis","Experienced analyst with 1 years working with excel, problem solving, adaptability",analyst,1
+CAND_0911,10,associate,"critical thinking, adaptability, communication, nodejs, devops, postgresql, python","Experienced fullstack developer with 10 years working with critical thinking, adaptability, communication",fullstack_developer,0
+CAND_0912,5,phd,"copywriting, communication, graphic design, seo, wordpress, creativity","Experienced content creator with 5 years working with copywriting, communication, graphic design",content_creator,0
+CAND_0913,10,phd,"leadership, sass","Experienced frontend developer with 10 years working with leadership, sass",frontend_developer,0
+CAND_0914,6,master,"php, html, problem solving, sass, nodejs, css, postgresql, javascript","Experienced web developer with 6 years working with php, html, problem solving",web_developer,1
+CAND_0915,0,high_school,"sql, requirements analysis, leadership, excel","Experienced business analyst with 0 years working with sql, requirements analysis, leadership",business_analyst,1
+CAND_0916,7,bachelor,"data visualization, machine learning, teamwork, critical thinking","Experienced data analyst with 7 years working with data visualization, machine learning, teamwork",data_analyst,0
+CAND_0917,4,master,"excel, adaptability, time management, data analysis, python","Experienced analyst with 4 years working with excel, adaptability, time management",analyst,1
+CAND_0918,6,bachelor,"jira, leadership, communication","Experienced project manager with 6 years working with jira, leadership, communication",project_manager,0
+CAND_0919,6,bachelor,"sem, teamwork, google ads, digital marketing, time management, conversion optimization, seo, social media","Experienced digital marketer with 6 years working with sem, teamwork, google ads",digital_marketer,1
+CAND_0920,1,master,"critical thinking, quality assurance, problem solving, bug tracking, leadership, manual testing, selenium, testing","Experienced qa engineer with 1 years working with critical thinking, quality assurance, problem solving",qa_engineer,1
+CAND_0921,1,associate,"leadership, python, c++, programming, java","Experienced software developer with 1 years working with leadership, python, c++",software_developer,1
+CAND_0922,8,phd,"critical thinking, api, communication, sql, c#, docker, java, python","Experienced backend developer with 8 years working with critical thinking, api, communication",backend_developer,1
+CAND_0923,3,associate,"wordpress, problem solving, time management, content strategy, creativity","Experienced content creator with 3 years working with wordpress, problem solving, time management",content_creator,0
+CAND_0924,2,master,"design, indesign, problem solving, teamwork, illustrator, adobe creative suite, time management","Experienced graphic designer with 2 years working with design, indesign, problem solving",graphic_designer,1
+CAND_0925,1,associate,"critical thinking, excel, sql, r, time management, python, creativity","Experienced business analyst with 1 years working with critical thinking, excel, sql",business_analyst,1
+CAND_0926,4,master,"teamwork, html, react, aws, communication, sql, css, javascript","Experienced fullstack developer with 4 years working with teamwork, html, react",fullstack_developer,1
+CAND_0927,0,bachelor,"problem solving, agile, docker, programming, javascript","Experienced software developer with 0 years working with problem solving, agile, docker",software_developer,1
+CAND_0928,8,master,"time management, adaptability","Experienced devops engineer with 8 years working with time management, adaptability",devops_engineer,0
+CAND_0929,7,phd,"adaptability, react","Experienced frontend developer with 7 years working with adaptability, react",frontend_developer,0
+CAND_0930,9,master,leadership,Experienced content creator with 9 years working with leadership,content_creator,0
+CAND_0931,9,bachelor,"communication, mongodb, aws","Experienced fullstack developer with 9 years working with communication, mongodb, aws",fullstack_developer,0
+CAND_0932,2,high_school,"problem solving, communication, critical thinking","Experienced mobile developer with 2 years working with problem solving, communication, critical thinking",mobile_developer,0
+CAND_0933,0,bachelor,"terraform, azure, aws, time management, jenkins","Experienced devops engineer with 0 years working with terraform, azure, aws",devops_engineer,0
+CAND_0934,3,bachelor,"critical thinking, html, problem solving, adaptability, react, sql, nodejs, mongodb, css, docker, javascript","Experienced fullstack developer with 3 years working with critical thinking, html, problem solving",fullstack_developer,1
+CAND_0935,9,master,"critical thinking, powerbi, excel, problem solving, statistics, tableau, sql, data analysis","Experienced analyst with 9 years working with critical thinking, powerbi, excel",analyst,1
+CAND_0936,10,associate,"problem solving, process modeling, r, creativity","Experienced business analyst with 10 years working with problem solving, process modeling, r",business_analyst,0
+CAND_0937,6,associate,"content writing, wordpress, communication, time management, seo, content strategy, social media","Experienced content creator with 6 years working with content writing, wordpress, communication",content_creator,1
+CAND_0938,6,master,"php, api, sql, time management, creativity","Experienced backend developer with 6 years working with php, api, sql",backend_developer,1
+CAND_0939,9,associate,"quality assurance, leadership, ci/cd, time management, creativity, testing","Experienced qa engineer with 9 years working with quality assurance, leadership, ci/cd",qa_engineer,1
+CAND_0940,0,phd,"adaptability, terraform, azure, aws","Experienced devops engineer with 0 years working with adaptability, terraform, azure",devops_engineer,0
+CAND_0941,4,associate,"wireframing, communication, user research, product management, a/b testing, time management, analytics","Experienced product manager with 4 years working with wireframing, communication, user research",product_manager,1
+CAND_0942,2,master,"color theory, problem solving, adobe creative suite, design","Experienced graphic designer with 2 years working with color theory, problem solving, adobe creative suite",graphic_designer,1
+CAND_0943,0,associate,"critical thinking, copywriting, adaptability, video editing, social media","Experienced content creator with 0 years working with critical thinking, copywriting, adaptability",content_creator,0
+CAND_0944,0,high_school,"problem solving, leadership, adaptability, figma, ui/ux","Experienced designer with 0 years working with problem solving, leadership, adaptability",designer,0
+CAND_0945,1,master,"prototyping, design, creativity, adaptability, adobe creative suite, sketch, ui/ux","Experienced ui ux designer with 1 years working with prototyping, design, creativity",ui_ux_designer,1
+CAND_0946,0,phd,"critical thinking, mobile, problem solving, flutter, app store","Experienced mobile developer with 0 years working with critical thinking, mobile, problem solving",mobile_developer,1
+CAND_0947,5,phd,"content writing, leadership, video editing, communication","Experienced content creator with 5 years working with content writing, leadership, video editing",content_creator,1
+CAND_0948,8,phd,"critical thinking, php, teamwork, azure, c#, docker","Experienced backend developer with 8 years working with critical thinking, php, teamwork",backend_developer,0
+CAND_0949,5,high_school,"html, problem solving, vue, react, figma, css, javascript, angular","Experienced frontend developer with 5 years working with html, problem solving, vue",frontend_developer,1
+CAND_0950,3,bachelor,"critical thinking, php, teamwork, react, sass, postgresql, time management","Experienced web developer with 3 years working with critical thinking, php, teamwork",web_developer,0
+CAND_0951,9,phd,"critical thinking, responsive design, creativity, leadership, vue, angular, ui/ux","Experienced frontend developer with 9 years working with critical thinking, responsive design, creativity",frontend_developer,0
+CAND_0952,6,master,"powerbi, excel, sql, r, time management, python","Experienced data analyst with 6 years working with powerbi, excel, sql",data_analyst,1
+CAND_0953,4,associate,"teamwork, html, problem solving, adaptability, nodejs, css, postgresql, javascript, typescript","Experienced web developer with 4 years working with teamwork, html, problem solving",web_developer,1
+CAND_0954,1,phd,"critical thinking, terraform, grafana, kubernetes, time management","Experienced devops engineer with 1 years working with critical thinking, terraform, grafana",devops_engineer,0
+CAND_0955,2,associate,"sql, tensorflow, python, critical thinking","Experienced data scientist with 2 years working with sql, tensorflow, python",data_scientist,1
+CAND_0956,10,master,"critical thinking, content marketing, sem, teamwork, digital marketing, communication, analytics","Experienced digital marketer with 10 years working with critical thinking, content marketing, sem",digital_marketer,1
+CAND_0957,3,associate,"critical thinking, problem solving, user research, figma, adobe creative suite, sketch","Experienced ui ux designer with 3 years working with critical thinking, problem solving, user research",ui_ux_designer,0
+CAND_0958,6,master,"bash, adaptability, communication, powershell, networking, creativity","Experienced system administrator with 6 years working with bash, adaptability, communication",system_administrator,0
+CAND_0959,8,high_school,"php, python, azure, adaptability","Experienced backend developer with 8 years working with php, python, azure",backend_developer,0
+CAND_0960,2,phd,"critical thinking, adaptability, deep learning, sql, numpy, python","Experienced data scientist with 2 years working with critical thinking, adaptability, deep learning",data_scientist,1
+CAND_0961,0,associate,"project management, critical thinking, jira, communication, stakeholder management","Experienced project manager with 0 years working with project management, critical thinking, jira",project_manager,1
+CAND_0962,7,associate,"roadmap planning, teamwork, leadership, communication, user research, product management, analytics, creativity","Experienced product manager with 7 years working with roadmap planning, teamwork, leadership",product_manager,1
+CAND_0963,4,associate,"problem solving, leadership, prometheus, grafana, docker, linux","Experienced devops engineer with 4 years working with problem solving, leadership, prometheus",devops_engineer,1
+CAND_0964,1,bachelor,"problem solving, kotlin","Experienced mobile developer with 1 years working with problem solving, kotlin",mobile_developer,0
+CAND_0965,10,associate,"content writing, teamwork, adaptability, communication, content strategy, graphic design, wordpress, creativity","Experienced content creator with 10 years working with content writing, teamwork, adaptability",content_creator,1
+CAND_0966,8,high_school,"critical thinking, communication, agile, programming, python","Experienced software developer with 8 years working with critical thinking, communication, agile",software_developer,1
+CAND_0967,3,phd,"roadmap planning, leadership, wireframing, communication, user research, product management, a/b testing, time management, analytics","Experienced product manager with 3 years working with roadmap planning, leadership, wireframing",product_manager,1
+CAND_0968,10,phd,"powerbi, excel, tableau, sql, agile, creativity","Experienced business analyst with 10 years working with powerbi, excel, tableau",business_analyst,1
+CAND_0969,1,phd,"go, critical thinking, php, leadership, adaptability, azure, nodejs","Experienced backend developer with 1 years working with go, critical thinking, php",backend_developer,0
+CAND_0970,7,phd,"content writing, problem solving, adaptability, communication, wordpress, analytics, creativity","Experienced content creator with 7 years working with content writing, problem solving, adaptability",content_creator,1
+CAND_0971,2,phd,"design, communication, user research, figma, adobe creative suite, time management, sketch, ui/ux","Experienced ui ux designer with 2 years working with design, communication, user research",ui_ux_designer,1
+CAND_0972,0,bachelor,"roadmap planning, problem solving, communication, analytics, creativity","Experienced product manager with 0 years working with roadmap planning, problem solving, communication",product_manager,0
+CAND_0973,0,phd,"quality assurance, adaptability, communication, testing, automation testing, security testing","Experienced qa engineer with 0 years working with quality assurance, adaptability, communication",qa_engineer,1
+CAND_0974,10,associate,"project management, risk management, communication","Experienced project manager with 10 years working with project management, risk management, communication",project_manager,1
+CAND_0975,7,master,"critical thinking, process modeling, teamwork, excel, sql, creativity","Experienced business analyst with 7 years working with critical thinking, process modeling, teamwork",business_analyst,1
+CAND_0976,1,associate,"prototyping, design, creativity, leadership, time management, sketch, ui/ux","Experienced ui ux designer with 1 years working with prototyping, design, creativity",ui_ux_designer,1
+CAND_0977,0,bachelor,"mobile, problem solving, kotlin, flutter, communication, google play, time management, react native, app store","Experienced mobile developer with 0 years working with mobile, problem solving, kotlin",mobile_developer,1
+CAND_0978,6,phd,"critical thinking, sketch, communication","Experienced ui ux designer with 6 years working with critical thinking, sketch, communication",ui_ux_designer,0
+CAND_0979,7,master,"programming, creativity, testing","Experienced software developer with 7 years working with programming, creativity, testing",software_developer,1
+CAND_0980,3,high_school,"project management, critical thinking, jira, communication, pmp","Experienced project manager with 3 years working with project management, critical thinking, jira",project_manager,1
+CAND_0981,4,high_school,"critical thinking, design, adaptability, adobe creative suite, time management","Experienced graphic designer with 4 years working with critical thinking, design, adaptability",graphic_designer,1
+CAND_0982,7,phd,"critical thinking, problem solving, terraform, prometheus, linux, docker, creativity, ansible","Experienced devops engineer with 7 years working with critical thinking, problem solving, terraform",devops_engineer,1
+CAND_0983,1,phd,"critical thinking, teamwork, creativity, figma, angular, ui/ux","Experienced frontend developer with 1 years working with critical thinking, teamwork, creativity",frontend_developer,0
+CAND_0984,0,bachelor,"programming, critical thinking","Experienced software developer with 0 years working with programming, critical thinking",software_developer,1
+CAND_0985,2,master,"critical thinking, process modeling, powerbi, business intelligence, r, creativity","Experienced business analyst with 2 years working with critical thinking, process modeling, powerbi",business_analyst,0
+CAND_0986,3,high_school,"java, leadership, javascript","Experienced software developer with 3 years working with java, leadership, javascript",software_developer,0
+CAND_0987,8,associate,"problem solving, terraform, prometheus, kubernetes, docker, linux","Experienced devops engineer with 8 years working with problem solving, terraform, prometheus",devops_engineer,1
+CAND_0988,9,bachelor,"problem solving, adaptability, terraform, azure, communication, kubernetes, docker, jenkins, linux","Experienced devops engineer with 9 years working with problem solving, adaptability, terraform",devops_engineer,1
+CAND_0989,3,associate,"product management, wireframing, leadership, communication","Experienced product manager with 3 years working with product management, wireframing, leadership",product_manager,1
+CAND_0990,11,bachelor,"adaptability, azure, ansible","Experienced devops engineer with 11 years working with adaptability, azure, ansible",devops_engineer,0
+CAND_0991,5,high_school,"creativity, html, adaptability, react, communication, css, javascript, ui/ux","Experienced frontend developer with 5 years working with creativity, html, adaptability",frontend_developer,1
+CAND_0992,9,phd,"critical thinking, pandas, tensorflow, leadership, problem solving, sql, pytorch, python","Experienced data scientist with 9 years working with critical thinking, pandas, tensorflow",data_scientist,1
+CAND_0993,8,phd,"teamwork, problem solving, adaptability, docker, linux","Experienced devops engineer with 8 years working with teamwork, problem solving, adaptability",devops_engineer,1
+CAND_0994,1,master,"design, indesign, teamwork, adaptability, communication, photoshop, adobe creative suite","Experienced graphic designer with 1 years working with design, indesign, teamwork",graphic_designer,1
+CAND_0995,3,phd,"problem solving, leadership, api, aws, sql, docker, creativity","Experienced backend developer with 3 years working with problem solving, leadership, api",backend_developer,1
+CAND_0996,1,high_school,"critical thinking, communication, adobe creative suite, design","Experienced graphic designer with 1 years working with critical thinking, communication, adobe creative suite",graphic_designer,1
+CAND_0997,5,bachelor,"time management, bug tracking, quality assurance, testing","Experienced qa engineer with 5 years working with time management, bug tracking, quality assurance",qa_engineer,1
+CAND_0998,10,bachelor,"critical thinking, webpack, php, sass, time management, creativity","Experienced web developer with 10 years working with critical thinking, webpack, php",web_developer,0
+CAND_0999,10,phd,"gitlab ci, adaptability, aws, linux, kubernetes, grafana, docker, ansible","Experienced devops engineer with 10 years working with gitlab ci, adaptability, aws",devops_engineer,1
+CAND_1000,10,master,"critical thinking, teamwork, api, azure, communication, sql, kubernetes, java, python","Experienced backend developer with 10 years working with critical thinking, teamwork, api",backend_developer,1
